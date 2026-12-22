@@ -804,7 +804,7 @@
   "settings.account.delete": "계정 삭제",
   "settings.account.delete.trigger": "내 계정 삭제",
   "settings.account.delete.title": "계정을 삭제하시겠습니까?",
-  "settings.account.delete.description": "계정을 삭제하면 저장된 음악 데이터가 제거됩니다. 이 작업은 되돌릴 수 없습니다.",
+  "settings.account.delete.description": "계정을 삭제하면 저장된 음악 데이터, 내 페이지, 합창 연표가 삭제됩니다. 이 작업은 되돌릴 수 없습니다.",
   "settings.account.delete.submit": "삭제",
   "settings.account.delete.result.success": "계정이 삭제되었습니다",
   "settings.account.delete.result.error": "계정 삭제에 실패했습니다",

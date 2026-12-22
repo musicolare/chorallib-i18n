@@ -804,7 +804,7 @@
   "settings.account.delete": "アカウントの削除",
   "settings.account.delete.trigger": "アカウントを削除する",
   "settings.account.delete.title": "アカウントを削除しますか？",
-  "settings.account.delete.description": "アカウントを削除すると、お気に入りの楽曲情報が削除されます。この操作は取り消せません。",
+  "settings.account.delete.description": "アカウントを削除すると、お気に入りの楽曲情報、マイページ、合唱年表が削除されます。この操作は取り消せません。",
   "settings.account.delete.submit": "削除する",
   "settings.account.delete.result.success": "アカウントが削除されました",
   "settings.account.delete.result.error": "アカウントの削除に失敗しました",

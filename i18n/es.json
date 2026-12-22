@@ -804,7 +804,7 @@
   "settings.account.delete": "Eliminar cuenta",
   "settings.account.delete.trigger": "Eliminar mi cuenta",
   "settings.account.delete.title": "¿Eliminar tu cuenta?",
-  "settings.account.delete.description": "Eliminar tu cuenta eliminará tus datos musicales guardados. Esta acción no se puede deshacer.",
+  "settings.account.delete.description": "Eliminar tu cuenta eliminará tus datos musicales guardados, tu página personal y tu cronología coral. Esta acción no se puede deshacer.",
   "settings.account.delete.submit": "Eliminar",
   "settings.account.delete.result.success": "Cuenta eliminada",
   "settings.account.delete.result.error": "Error al eliminar la cuenta",

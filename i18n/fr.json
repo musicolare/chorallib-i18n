@@ -804,7 +804,7 @@
   "settings.account.delete": "Supprimer le compte",
   "settings.account.delete.trigger": "Supprimer mon compte",
   "settings.account.delete.title": "Supprimer votre compte ?",
-  "settings.account.delete.description": "La suppression de votre compte supprimera vos données musicales enregistrées. Cette action est irréversible.",
+  "settings.account.delete.description": "La suppression de votre compte supprimera vos données musicales enregistrées, votre page personnelle et votre chronologie chorale. Cette action est irréversible.",
   "settings.account.delete.submit": "Supprimer",
   "settings.account.delete.result.success": "Compte supprimé",
   "settings.account.delete.result.error": "Échec de la suppression du compte",

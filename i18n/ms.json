@@ -804,7 +804,7 @@
   "settings.account.delete": "Padam Akaun",
   "settings.account.delete.trigger": "Padam akaun saya",
   "settings.account.delete.title": "Padam akaun anda?",
-  "settings.account.delete.description": "Memadam akaun anda akan menghapuskan data muzik tersimpan anda. Tindakan ini tidak boleh dibuat asal.",
+  "settings.account.delete.description": "Memadam akaun anda akan menghapuskan data muzik tersimpan, halaman peribadi dan garis masa koral anda. Tindakan ini tidak boleh dibuat asal.",
   "settings.account.delete.submit": "Padam",
   "settings.account.delete.result.success": "Akaun telah dipadam",
   "settings.account.delete.result.error": "Gagal memadam akaun",

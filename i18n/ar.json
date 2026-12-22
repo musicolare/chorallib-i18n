@@ -804,7 +804,7 @@
   "settings.account.delete": "حذف الحساب",
   "settings.account.delete.trigger": "حذف حسابي",
   "settings.account.delete.title": "هل تريد حذف حسابك؟",
-  "settings.account.delete.description": "سيؤدي حذف حسابك إلى إزالة بيانات الموسيقى المحفوظة. لا يمكن التراجع عن هذا الإجراء.",
+  "settings.account.delete.description": "سيؤدي حذف حسابك إلى إزالة بيانات الموسيقى المحفوظة وصفحتك الشخصية وجدولك الزمني للكورال. لا يمكن التراجع عن هذا الإجراء.",
   "settings.account.delete.submit": "حذف",
   "settings.account.delete.result.success": "تم حذف الحساب",
   "settings.account.delete.result.error": "فشل حذف الحساب",

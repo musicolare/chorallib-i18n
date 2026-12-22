@@ -804,7 +804,7 @@
   "settings.account.delete": "Konto löschen",
   "settings.account.delete.trigger": "Mein Konto löschen",
   "settings.account.delete.title": "Konto löschen?",
-  "settings.account.delete.description": "Das Löschen Ihres Kontos entfernt Ihre gespeicherten Musikdaten. Diese Aktion kann nicht rückgängig gemacht werden.",
+  "settings.account.delete.description": "Das Löschen Ihres Kontos entfernt Ihre gespeicherten Musikdaten, Ihre persönliche Seite und Ihre Chor-Zeitleiste. Diese Aktion kann nicht rückgängig gemacht werden.",
   "settings.account.delete.submit": "Löschen",
   "settings.account.delete.result.success": "Konto gelöscht",
   "settings.account.delete.result.error": "Konto konnte nicht gelöscht werden",

@@ -970,6 +970,7 @@
   "page.external.edit.members.invitationPending": "Invito già in sospeso",
   "page.external.edit.members.remove": "Rimuovi membro",
   "page.external.edit.members.removeConfirm": "Sei sicuro di voler rimuovere questo membro?",
+  "page.external.edit.members.removeError": "Impossibile rimuovere il membro. Ricarica la pagina e riprova.",
   "page.external.edit.members.transfer": "Trasferisci proprietà",
   "page.external.edit.members.transferConfirm": "Sei sicuro di voler trasferire la proprietà a questo membro?\nDopo il trasferimento, alcune funzioni di amministrazione come la gestione dei membri e la fatturazione saranno nascoste dal tuo account e controllate dal nuovo proprietario.",
   "page.external.edit.members.transferError": "Impossibile trasferire la proprietà. Ricarica la pagina e riprova.",

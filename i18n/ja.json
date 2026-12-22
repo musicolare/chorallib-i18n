@@ -970,6 +970,7 @@
   "page.external.edit.members.invitationPending": "既に招待を送信済みです",
   "page.external.edit.members.remove": "メンバーを削除",
   "page.external.edit.members.removeConfirm": "このメンバーを削除しますか？",
+  "page.external.edit.members.removeError": "メンバーを削除できませんでした。ページを再読み込みして、もう一度お試しください。",
   "page.external.edit.members.transfer": "オーナー権限を移譲",
   "page.external.edit.members.transferConfirm": "このメンバーにオーナー権限を移譲しますか？\n移譲後、あなたの管理タブではメンバー管理やお支払いなどの一部機能が非表示になり、新しいオーナーに管理権限が移ります。",
   "page.external.edit.members.transferError": "オーナー権限を移譲できませんでした。ページを再読み込みして、もう一度お試しください。",

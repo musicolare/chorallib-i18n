@@ -970,6 +970,7 @@
   "page.external.edit.members.invitationPending": "Запрошення вже надіслано",
   "page.external.edit.members.remove": "Видалити учасника",
   "page.external.edit.members.removeConfirm": "Ви впевнені, що хочете видалити цього учасника?",
+  "page.external.edit.members.removeError": "Не вдалося видалити учасника. Оновіть сторінку та спробуйте ще раз.",
   "page.external.edit.members.transfer": "Передати право власності",
   "page.external.edit.members.transferConfirm": "Ви впевнені, що хочете передати право власності цьому учаснику?\nПісля передачі деякі функції адміністратора, такі як керування учасниками та оплата, будуть приховані з вашого облікового запису та перейдуть до нового власника.",
   "page.external.edit.members.transferError": "Не вдалося передати право власності. Оновіть сторінку та спробуйте ще раз.",

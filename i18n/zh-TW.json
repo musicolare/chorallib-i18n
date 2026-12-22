@@ -970,6 +970,7 @@
   "page.external.edit.members.invitationPending": "邀請已發送",
   "page.external.edit.members.remove": "移除成員",
   "page.external.edit.members.removeConfirm": "確認移除此成員？",
+  "page.external.edit.members.removeError": "無法移除成員。請重新整理頁面後再試一次。",
   "page.external.edit.members.transfer": "轉讓擁有權",
   "page.external.edit.members.transferConfirm": "確認將擁有權轉讓給此成員？\n轉讓後，成員管理和帳單等管理功能將從您的帳號中隱藏，由新擁有者管理。",
   "page.external.edit.members.transferError": "無法轉讓擁有權。請重新整理頁面後再試一次。",

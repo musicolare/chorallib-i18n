@@ -970,6 +970,7 @@
   "page.external.edit.members.invitationPending": "Einladung bereits ausstehend",
   "page.external.edit.members.remove": "Mitglied entfernen",
   "page.external.edit.members.removeConfirm": "Möchten Sie dieses Mitglied wirklich entfernen?",
+  "page.external.edit.members.removeError": "Das Mitglied konnte nicht entfernt werden. Bitte laden Sie die Seite neu und versuchen Sie es erneut.",
   "page.external.edit.members.transfer": "Eigentümerschaft übertragen",
   "page.external.edit.members.transferConfirm": "Möchten Sie die Eigentümerschaft wirklich an dieses Mitglied übertragen?\nNach der Übertragung werden einige Admin-Funktionen wie Mitgliederverwaltung und Abrechnung in Ihrem Konto ausgeblendet und vom neuen Eigentümer kontrolliert.",
   "page.external.edit.members.transferError": "Die Eigentümerschaft konnte nicht übertragen werden. Bitte laden Sie die Seite neu und versuchen Sie es erneut.",

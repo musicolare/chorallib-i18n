@@ -970,6 +970,7 @@
   "page.external.edit.members.invitationPending": "Kutse on juba ootel",
   "page.external.edit.members.remove": "Eemalda liige",
   "page.external.edit.members.removeConfirm": "Kas soovite kindlasti selle liikme eemaldada?",
+  "page.external.edit.members.removeError": "Liiget ei õnnestunud eemaldada. Laadige leht uuesti ja proovige uuesti.",
   "page.external.edit.members.transfer": "Anna omandiõigus üle",
   "page.external.edit.members.transferConfirm": "Kas soovite kindlasti sellele liikmele omandiõiguse üle anda?\nPärast üleandmist peidetakse teie kontolt osa haldusfunktsioone, nagu liikmete haldus ja arveldus, ning neid haldab uus omanik.",
   "page.external.edit.members.transferError": "Omandiõigust ei õnnestunud üle anda. Laadige leht uuesti ja proovige uuesti.",

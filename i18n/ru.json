@@ -970,6 +970,7 @@
   "page.external.edit.members.invitationPending": "Приглашение уже отправлено",
   "page.external.edit.members.remove": "Удалить участника",
   "page.external.edit.members.removeConfirm": "Вы уверены, что хотите удалить этого участника?",
+  "page.external.edit.members.removeError": "Не удалось удалить участника. Обновите страницу и попробуйте ещё раз.",
   "page.external.edit.members.transfer": "Передать владение",
   "page.external.edit.members.transferConfirm": "Вы уверены, что хотите передать владение этому участнику?\nПосле передачи некоторые функции администратора, такие как управление участниками и оплата, будут скрыты из вашего аккаунта и перейдут к новому владельцу.",
   "page.external.edit.members.transferError": "Не удалось передать владение. Обновите страницу и попробуйте ещё раз.",

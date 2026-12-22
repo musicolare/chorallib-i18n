@@ -804,7 +804,7 @@
   "settings.account.delete": "Kustuta konto",
   "settings.account.delete.trigger": "Kustuta minu konto",
   "settings.account.delete.title": "Kas kustutada teie konto?",
-  "settings.account.delete.description": "Konto kustutamisel eemaldatakse teie salvestatud muusikaandmed. Seda toimingut ei saa tagasi võtta.",
+  "settings.account.delete.description": "Konto kustutamisel eemaldatakse teie salvestatud muusikaandmed, teie isiklik leht ja teie kooritegevuse ajajoon. Seda toimingut ei saa tagasi võtta.",
   "settings.account.delete.submit": "Kustuta",
   "settings.account.delete.result.success": "Konto kustutati",
   "settings.account.delete.result.error": "Konto kustutamine ebaõnnestus",

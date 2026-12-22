@@ -804,7 +804,7 @@
   "settings.account.delete": "Удалить аккаунт",
   "settings.account.delete.trigger": "Удалить мой аккаунт",
   "settings.account.delete.title": "Удалить аккаунт?",
-  "settings.account.delete.description": "Удаление аккаунта приведёт к удалению сохранённых музыкальных данных. Это действие необратимо.",
+  "settings.account.delete.description": "Удаление аккаунта приведёт к удалению сохранённых музыкальных данных, вашей личной страницы и хоровой хронологии. Это действие необратимо.",
   "settings.account.delete.submit": "Удалить",
   "settings.account.delete.result.success": "Аккаунт удалён",
   "settings.account.delete.result.error": "Не удалось удалить аккаунт",

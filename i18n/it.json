@@ -804,7 +804,7 @@
   "settings.account.delete": "Elimina account",
   "settings.account.delete.trigger": "Elimina il mio account",
   "settings.account.delete.title": "Eliminare l'account?",
-  "settings.account.delete.description": "L'eliminazione dell'account rimuoverà i dati musicali salvati. Questa azione non può essere annullata.",
+  "settings.account.delete.description": "L'eliminazione dell'account rimuoverà i dati musicali salvati, la tua pagina personale e la tua cronologia corale. Questa azione non può essere annullata.",
   "settings.account.delete.submit": "Elimina",
   "settings.account.delete.result.success": "Account eliminato",
   "settings.account.delete.result.error": "Impossibile eliminare l'account",

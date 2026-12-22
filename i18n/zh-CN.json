@@ -804,7 +804,7 @@
   "settings.account.delete": "删除账号",
   "settings.account.delete.trigger": "删除我的账号",
   "settings.account.delete.title": "删除账号？",
-  "settings.account.delete.description": "删除账号将移除您保存的音乐数据。此操作无法撤销。",
+  "settings.account.delete.description": "删除账号将移除您保存的音乐数据、个人页面和合唱年表。此操作无法撤销。",
   "settings.account.delete.submit": "删除",
   "settings.account.delete.result.success": "账号已删除",
   "settings.account.delete.result.error": "删除账号失败",

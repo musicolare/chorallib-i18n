@@ -804,7 +804,7 @@
   "settings.account.delete": "Delete Account",
   "settings.account.delete.trigger": "Delete my account",
   "settings.account.delete.title": "Delete your account?",
-  "settings.account.delete.description": "Deleting your account will remove your saved music data. This action cannot be undone.",
+  "settings.account.delete.description": "Deleting your account will remove your saved music data, your personal page, and your choral timeline. This action cannot be undone.",
   "settings.account.delete.submit": "Delete",
   "settings.account.delete.result.success": "Account deleted",
   "settings.account.delete.result.error": "Failed to delete account",

@@ -804,7 +804,7 @@
   "settings.account.delete": "刪除帳號",
   "settings.account.delete.trigger": "刪除我的帳號",
   "settings.account.delete.title": "刪除帳號？",
-  "settings.account.delete.description": "刪除帳號將移除您儲存的音樂資料。此操作無法復原。",
+  "settings.account.delete.description": "刪除帳號將移除您儲存的音樂資料、個人頁面和合唱年表。此操作無法復原。",
   "settings.account.delete.submit": "刪除",
   "settings.account.delete.result.success": "帳號已刪除",
   "settings.account.delete.result.error": "刪除帳號失敗",

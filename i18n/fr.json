@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "Liens créés auparavant. Ils restent utilisables jusqu'à leur expiration.",
   "page.external.edit.events.deleteOnSale": "Impossible de supprimer un événement dont les billets sont en vente. Arrêtez la vente dans l’écran de billetterie, puis supprimez l’événement.",
   "page.external.edit.events.deleteOwnerOnly": "Seul le propriétaire de la page peut supprimer les événements ayant des commandes de billets.",
+  "page.external.edit.events.editLockedTitle": "Impossible de modifier cet événement",
+  "page.external.edit.events.editFormerOwnerSold": "Cet événement est terminé et l'ancien propriétaire a vendu des billets pour celui-ci, ses informations ne peuvent donc pas être modifiées. Vous pouvez l'ajouter à la chronologie et modifier la chronologie.",
   "page.external.edit.events.deleteRequestDescription": "Cet événement a des ventes pas encore versées, ou des paiements et remboursements en cours. À l’enregistrement, la suppression commence : l’événement est retiré des pages publiques et la vente s’arrête. Il sera supprimé automatiquement une fois les versements et remboursements terminés. D’ici là, vous pouvez annuler la suppression.",
   "page.external.edit.events.removed.title": "Événements supprimés",
   "page.external.edit.events.removed.description": "Vous pouvez restaurer les événements supprimés. Les événements en cours de suppression sont supprimés automatiquement une fois les versements et remboursements terminés.",

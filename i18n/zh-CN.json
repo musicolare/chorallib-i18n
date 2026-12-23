@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "以前发放的链接，在有效期内仍可使用。",
   "page.external.edit.events.deleteOnSale": "正在售票的活动无法删除。请先在售票页面停止售票，再删除活动。",
   "page.external.edit.events.deleteOwnerOnly": "有门票订单的活动只能由页面所有者删除。",
+  "page.external.edit.events.editLockedTitle": "无法编辑此活动",
+  "page.external.edit.events.editFormerOwnerSold": "此活动已结束，且门票由前任所有者售出，因此无法编辑活动内容。您可以将其添加到年表，也可以编辑年表。",
   "page.external.edit.events.deleteRequestDescription": "此活动有尚未入账的销售额，或仍在进行的付款与退款。保存后将开始删除：活动会从公开页面隐藏并停止售票。入账和退款完成后会自动删除。在此之前可以取消删除。",
   "page.external.edit.events.removed.title": "已删除的活动",
   "page.external.edit.events.removed.description": "已删除的活动可以恢复。正在删除的活动会在入账和退款完成后自动删除。",

@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "Link creati in precedenza. Si possono usare fino alla scadenza.",
   "page.external.edit.events.deleteOnSale": "Non puoi eliminare eventi con biglietti in vendita. Interrompi la vendita nella schermata di vendita dei biglietti, poi elimina l’evento.",
   "page.external.edit.events.deleteOwnerOnly": "Solo il proprietario della pagina può eliminare gli eventi con ordini di biglietti.",
+  "page.external.edit.events.editLockedTitle": "Impossibile modificare questo evento",
+  "page.external.edit.events.editFormerOwnerSold": "Questo evento è terminato e il proprietario precedente ne ha venduto i biglietti, quindi i suoi dati non possono essere modificati. Puoi aggiungerlo alla cronologia e modificare la cronologia.",
   "page.external.edit.events.deleteRequestDescription": "Questo evento ha vendite non ancora accreditate o pagamenti e rimborsi in corso. Al salvataggio inizia l’eliminazione: l’evento viene nascosto dalle pagine pubbliche e la vendita si interrompe. Verrà eliminato automaticamente al termine di accrediti e rimborsi. Fino ad allora puoi annullare l’eliminazione.",
   "page.external.edit.events.removed.title": "Eventi eliminati",
   "page.external.edit.events.removed.description": "Puoi ripristinare gli eventi eliminati. Gli eventi in eliminazione vengono eliminati automaticamente al termine di accrediti e rimborsi.",

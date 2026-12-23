@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "Varem väljastatud lingid. Neid saab kasutada kuni aegumiseni.",
   "page.external.edit.events.deleteOnSale": "Üritust, mille pileteid müüakse, ei saa kustutada. Peata müük piletimüügi vaates ja kustuta seejärel üritus.",
   "page.external.edit.events.deleteOwnerOnly": "Piletitellimustega üritusi saab kustutada ainult lehe omanik.",
+  "page.external.edit.events.editLockedTitle": "Seda üritust ei saa muuta",
+  "page.external.edit.events.editFormerOwnerSold": "See üritus on lõppenud ja eelmine omanik müüs sellele pileteid, seetõttu ei saa selle andmeid muuta. Saad selle ajajoonele lisada ja ajajoont muuta.",
   "page.external.edit.events.deleteRequestDescription": "Sellel üritusel on veel välja maksmata müüki või pooleli makseid ja tagasimakseid. Salvestamisel algab kustutamine: üritus peidetakse avalikelt lehtedelt ja müük peatatakse. See kustutatakse automaatselt, kui väljamaksed ja tagasimaksed on lõppenud. Seni saad kustutamise tühistada.",
   "page.external.edit.events.removed.title": "Kustutatud üritused",
   "page.external.edit.events.removed.description": "Kustutatud üritusi saab taastada. Kustutamisel olevad üritused kustutatakse automaatselt, kui väljamaksed ja tagasimaksed on lõppenud.",

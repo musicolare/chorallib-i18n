@@ -1781,7 +1781,7 @@
   "tickets.setup.legalEdit": "表記を編集",
   "tickets.setup.legalCreate": "表記を登録する",
   "tickets.events.next.canceled": "公演を中止しました。支払済みのチケットは自動で払い戻します。",
-  "tickets.events.next.formerOwner": "前のオーナーがチケットを販売したイベントです。売上と購入者の記録を読むことだけができます。",
+  "tickets.events.next.formerOwner": "前のオーナーがチケットを販売したイベントです。売上と購入者の記録を読むことしかできません。",
   "tickets.events.next.ended": "公演は終わりました。売上金の入金までは、名簿と払い戻しを使えます。",
   "tickets.events.next.salesEnded": "販売を終えました。開演後も売るときは、券種の販売終了を公演の終わりまでの日時にしてください。",
   "tickets.events.lockedAfterEnd": "公演が終わったので、券種・クーポン・販売の設定は変えられません。払い戻しと購入者へのメールは引き続き使えます。",

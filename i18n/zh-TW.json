@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "編輯標示",
   "tickets.setup.legalCreate": "登錄標示",
   "tickets.events.next.canceled": "演出已取消。已付款的票券將自動退款。",
+  "tickets.events.next.formerOwner": "此活動的票券由前任擁有者售出。只能查看銷售和購買者紀錄。",
   "tickets.events.next.ended": "演出已結束。在銷售款項匯出之前，仍可使用名單和退款功能。",
   "tickets.events.next.salesEnded": "販售已結束。如需在演出開始後繼續販售，請將票種的販售結束設為不晚於演出結束的時間。",
   "tickets.events.lockedAfterEnd": "演出已結束，票種、優惠券和銷售設定無法再變更。仍可以退款和寄送電子郵件給購買者。",
@@ -2334,6 +2335,7 @@
   "page.external.edit.events.removed.error": "無法還原活動。請重新載入頁面。",
   "tickets.sales.error.eventDeleteRequested": "活動正在刪除，無法恢復售票",
   "tickets.eventDeleted.notice": "此活動已刪除。可以查看銷售和購買者紀錄，但無法售票、退款或進行其他操作。可在官方頁面編輯的「活動」中還原。",
+  "tickets.formerOwnerEvent.notice": "此活動的票券由前任擁有者售出。可以查看銷售和購買者紀錄，但無法售票、退款、寄送郵件給購買者或進行其他操作。",
   "tickets.eventDeleteRequest.notice": "此活動正在刪除。無法恢復售票，但入帳、退款、給購買者的通知和入場核驗會繼續。入帳和退款完成後會自動刪除。",
   "tickets.events.deleteRequested": "刪除中",
   "tickets.deletedEvents.title": "已刪除的活動"

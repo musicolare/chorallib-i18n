@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "Modifica l'informativa",
   "tickets.setup.legalCreate": "Crea l'informativa",
   "tickets.events.next.canceled": "Il concerto è stato annullato. I biglietti pagati vengono rimborsati automaticamente.",
+  "tickets.events.next.formerOwner": "Il proprietario precedente ha venduto i biglietti di questo evento. Puoi solo consultare vendite e acquirenti.",
   "tickets.events.next.ended": "Il concerto è terminato. Fino all'accredito degli incassi puoi usare l'elenco partecipanti e i rimborsi.",
   "tickets.events.next.salesEnded": "La vendita è terminata. Per continuare a vendere dopo l'inizio, imposta la fine vendita dei tipi di biglietto non oltre la fine dello spettacolo.",
   "tickets.events.lockedAfterEnd": "Lo spettacolo è terminato, quindi tipi di biglietto, coupon e impostazioni di vendita non possono più essere modificati. Puoi comunque effettuare rimborsi e inviare email agli acquirenti.",
@@ -2334,6 +2335,7 @@
   "page.external.edit.events.removed.error": "Impossibile recuperare l’evento. Ricarica la pagina.",
   "tickets.sales.error.eventDeleteRequested": "Non puoi riprendere la vendita mentre l’evento viene eliminato",
   "tickets.eventDeleted.notice": "Questo evento è stato eliminato. Puoi consultare vendite e acquirenti, ma non vendere, rimborsare o apportare altre modifiche. Puoi ripristinarlo da «Eventi» nell’editor della pagina ufficiale.",
+  "tickets.formerOwnerEvent.notice": "Il proprietario precedente ha venduto i biglietti di questo evento. Puoi consultare vendite e acquirenti, ma non vendere, rimborsare, inviare email agli acquirenti o apportare altre modifiche.",
   "tickets.eventDeleteRequest.notice": "Questo evento è in fase di eliminazione. Non puoi riprendere la vendita, ma accrediti, rimborsi, avvisi agli acquirenti e controllo degli ingressi continuano. Verrà eliminato automaticamente al termine di accrediti e rimborsi.",
   "tickets.events.deleteRequested": "Eliminazione in corso",
   "tickets.deletedEvents.title": "Eventi eliminati"

@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "Modifier les mentions",
   "tickets.setup.legalCreate": "Créer les mentions",
   "tickets.events.next.canceled": "Le concert a été annulé. Les billets payés sont remboursés automatiquement.",
+  "tickets.events.next.formerOwner": "L’ancien propriétaire a vendu des billets pour cet événement. Vous pouvez uniquement consulter les ventes et les acheteurs.",
   "tickets.events.next.ended": "Le concert est terminé. Jusqu'au versement des recettes, vous pouvez utiliser la liste des participants et les remboursements.",
   "tickets.events.next.salesEnded": "La vente est terminée. Pour continuer à vendre après le début, réglez la fin de vente des types de billets au plus tard à la fin du concert.",
   "tickets.events.lockedAfterEnd": "La représentation est terminée : les types de billets, les codes promo et les paramètres de vente ne peuvent plus être modifiés. Vous pouvez toujours rembourser et envoyer des e-mails aux acheteurs.",
@@ -2334,6 +2335,7 @@
   "page.external.edit.events.removed.error": "Impossible de récupérer l’événement. Veuillez recharger la page.",
   "tickets.sales.error.eventDeleteRequested": "Impossible de reprendre la vente pendant la suppression de l’événement",
   "tickets.eventDeleted.notice": "Cet événement a été supprimé. Vous pouvez consulter les ventes et les acheteurs, mais pas vendre, rembourser ni faire d’autres modifications. Vous pouvez le restaurer depuis « Événements » dans l’éditeur de la page officielle.",
+  "tickets.formerOwnerEvent.notice": "L’ancien propriétaire a vendu des billets pour cet événement. Vous pouvez consulter les ventes et les acheteurs, mais pas vendre, rembourser, envoyer d’e-mails aux acheteurs ni faire d’autres modifications.",
   "tickets.eventDeleteRequest.notice": "Cet événement est en cours de suppression. La vente ne peut pas reprendre, mais les versements, les remboursements, les messages aux acheteurs et le contrôle des entrées continuent. Il sera supprimé automatiquement une fois les versements et remboursements terminés.",
   "tickets.events.deleteRequested": "Suppression en cours",
   "tickets.deletedEvents.title": "Événements supprimés"

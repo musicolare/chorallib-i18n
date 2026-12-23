@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "表記を編集",
   "tickets.setup.legalCreate": "表記を登録する",
   "tickets.events.next.canceled": "公演を中止しました。支払済みのチケットは自動で払い戻します。",
+  "tickets.events.next.formerOwner": "前のオーナーがチケットを販売したイベントです。売上と購入者の記録を読むことだけができます。",
   "tickets.events.next.ended": "公演は終わりました。売上金の入金までは、名簿と払い戻しを使えます。",
   "tickets.events.next.salesEnded": "販売を終えました。開演後も売るときは、券種の販売終了を公演の終わりまでの日時にしてください。",
   "tickets.events.lockedAfterEnd": "公演が終わったので、券種・クーポン・販売の設定は変えられません。払い戻しと購入者へのメールは引き続き使えます。",
@@ -2334,6 +2335,7 @@
   "page.external.edit.events.removed.error": "イベントを戻せませんでした。ページを読み込み直してください。",
   "tickets.sales.error.eventDeleteRequested": "このイベントは削除の手続き中のため、販売を再開できません",
   "tickets.eventDeleted.notice": "このイベントは削除されています。売上と購入者の記録は読めますが、販売や払い戻しなどの操作はできません。公式ページの編集の「イベント」から復元できます。",
+  "tickets.formerOwnerEvent.notice": "前のオーナーがチケットを販売したイベントです。売上と購入者の記録は読めますが、販売や払い戻し、購入者へのメールなどの操作はできません。",
   "tickets.eventDeleteRequest.notice": "このイベントは削除の手続き中です。販売は再開できませんが、入金・払い戻し・購入者へのお知らせ・入場の受付は続けられます。入金と返金が終わると自動で削除されます。",
   "tickets.events.deleteRequested": "削除の手続き中",
   "tickets.deletedEvents.title": "削除したイベント"

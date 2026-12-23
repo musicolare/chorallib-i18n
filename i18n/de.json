@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "Angaben bearbeiten",
   "tickets.setup.legalCreate": "Angaben erstellen",
   "tickets.events.next.canceled": "Die Aufführung wurde abgesagt. Bezahlte Tickets werden automatisch erstattet.",
+  "tickets.events.next.formerOwner": "Der frühere Inhaber hat Tickets für diese Veranstaltung verkauft. Du kannst nur die Verkaufs- und Käuferdaten lesen.",
   "tickets.events.next.ended": "Die Aufführung ist beendet. Bis zur Auszahlung kannst du die Teilnehmerliste und Erstattungen nutzen.",
   "tickets.events.next.salesEnded": "Der Verkauf ist beendet. Um nach Beginn weiter zu verkaufen, setze das Verkaufsende der Ticketarten auf einen Zeitpunkt bis spätestens zum Ende der Veranstaltung.",
   "tickets.events.lockedAfterEnd": "Die Aufführung ist vorbei, daher können Ticketarten, Gutscheine und Verkaufseinstellungen nicht mehr geändert werden. Erstattungen und E-Mails an Käufer sind weiterhin möglich.",
@@ -2334,6 +2335,7 @@
   "page.external.edit.events.removed.error": "Die Veranstaltung konnte nicht zurückgeholt werden. Bitte lade die Seite neu.",
   "tickets.sales.error.eventDeleteRequested": "Der Verkauf kann nicht fortgesetzt werden, solange die Veranstaltung gelöscht wird",
   "tickets.eventDeleted.notice": "Diese Veranstaltung wurde gelöscht. Du kannst Verkaufs- und Käuferdaten lesen, aber nicht verkaufen, erstatten oder andere Änderungen vornehmen. Wiederherstellen kannst du sie unter „Veranstaltungen“ im Editor der offiziellen Seite.",
+  "tickets.formerOwnerEvent.notice": "Der frühere Inhaber hat Tickets für diese Veranstaltung verkauft. Du kannst Verkaufs- und Käuferdaten lesen, aber nicht verkaufen, erstatten, Käufern E-Mails senden oder andere Änderungen vornehmen.",
   "tickets.eventDeleteRequest.notice": "Diese Veranstaltung wird gelöscht. Der Verkauf kann nicht fortgesetzt werden, aber Auszahlungen, Erstattungen, Mitteilungen an Käufer und der Einlass laufen weiter. Sie wird automatisch gelöscht, sobald Auszahlungen und Erstattungen abgeschlossen sind.",
   "tickets.events.deleteRequested": "Löschung läuft",
   "tickets.deletedEvents.title": "Gelöschte Veranstaltungen"

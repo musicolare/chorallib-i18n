@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "Editar el aviso",
   "tickets.setup.legalCreate": "Crear el aviso",
   "tickets.events.next.canceled": "El concierto se ha cancelado. Las entradas pagadas se reembolsan automáticamente.",
+  "tickets.events.next.formerOwner": "El propietario anterior vendió entradas para este evento. Solo puedes consultar las ventas y los compradores.",
   "tickets.events.next.ended": "El concierto ha terminado. Hasta el cobro de los ingresos puedes usar la lista de asistentes y los reembolsos.",
   "tickets.events.next.salesEnded": "La venta ha terminado. Para seguir vendiendo después del inicio, pon el fin de venta de los tipos de entrada no más tarde del final de la función.",
   "tickets.events.lockedAfterEnd": "La actuación ha terminado, así que ya no se pueden cambiar los tipos de entrada, los cupones ni la configuración de venta. Aún puedes hacer reembolsos y enviar correos a los compradores.",
@@ -2334,6 +2335,7 @@
   "page.external.edit.events.removed.error": "No se pudo recuperar el evento. Vuelve a cargar la página.",
   "tickets.sales.error.eventDeleteRequested": "No se puede reanudar la venta mientras el evento se está eliminando",
   "tickets.eventDeleted.notice": "Este evento se ha eliminado. Puedes consultar las ventas y los compradores, pero no vender, reembolsar ni hacer otros cambios. Puedes restaurarlo desde «Eventos» en el editor de la página oficial.",
+  "tickets.formerOwnerEvent.notice": "El propietario anterior vendió entradas para este evento. Puedes consultar las ventas y los compradores, pero no vender, reembolsar, enviar correos a los compradores ni hacer otros cambios.",
   "tickets.eventDeleteRequest.notice": "Este evento se está eliminando. No se puede reanudar la venta, pero los pagos, los reembolsos, los avisos a compradores y el control de acceso continúan. Se eliminará automáticamente cuando terminen los pagos y reembolsos.",
   "tickets.events.deleteRequested": "Eliminación en curso",
   "tickets.deletedEvents.title": "Eventos eliminados"

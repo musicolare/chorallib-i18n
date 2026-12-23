@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "Enlaces creados anteriormente. Se pueden usar hasta que caduquen.",
   "page.external.edit.events.deleteOnSale": "No se pueden eliminar eventos con entradas a la venta. Detén la venta en la pantalla de venta de entradas y luego elimina el evento.",
   "page.external.edit.events.deleteOwnerOnly": "Solo el propietario de la página puede eliminar eventos con pedidos de entradas.",
+  "page.external.edit.events.editLockedTitle": "No se puede editar este evento",
+  "page.external.edit.events.editFormerOwnerSold": "Este evento ya ha terminado y el propietario anterior vendió entradas para él, por lo que no se pueden editar sus datos. Puedes añadirlo a la cronología y editar la cronología.",
   "page.external.edit.events.deleteRequestDescription": "Este evento tiene ventas aún no pagadas o pagos y reembolsos en curso. Al guardar, comienza la eliminación: el evento se oculta de las páginas públicas y se detiene la venta. Se eliminará automáticamente cuando terminen los pagos y reembolsos. Hasta entonces, puedes cancelar la eliminación.",
   "page.external.edit.events.removed.title": "Eventos eliminados",
   "page.external.edit.events.removed.description": "Puedes restaurar los eventos eliminados. Los eventos en proceso de eliminación se eliminan automáticamente cuando terminan los pagos y reembolsos.",

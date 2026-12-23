@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "以前に発行したリンクです。有効期限まで使えます。",
   "page.external.edit.events.deleteOnSale": "チケットを販売中のイベントは削除できません。チケット販売の画面で販売を止めてから削除してください。",
   "page.external.edit.events.deleteOwnerOnly": "チケットの注文があるイベントは、ページのオーナーだけが削除できます。",
+  "page.external.edit.events.editLockedTitle": "このイベントは編集できません",
+  "page.external.edit.events.editFormerOwnerSold": "前のオーナーがチケットを販売したイベントの内容は、イベントが終わったあとは編集できません。タイムラインへの追加と、タイムラインの編集はできます。",
   "page.external.edit.events.deleteRequestDescription": "このイベントには、入金前の売上か、支払待ち・返金中の注文があります。保存すると削除の手続きに入り、公開のページから外して販売を止めます。入金と返金が終わったら自動で削除します。それまでは削除を取り消せます。",
   "page.external.edit.events.removed.title": "削除したイベント",
   "page.external.edit.events.removed.description": "削除したイベントは復元できます。削除の手続き中のイベントは、入金と返金が終わると自動で削除されます。",

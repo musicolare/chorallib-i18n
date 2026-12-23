@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "Pautan yang dikeluarkan sebelum ini. Boleh digunakan sehingga tamat tempoh.",
   "page.external.edit.events.deleteOnSale": "Acara yang tiketnya sedang dijual tidak boleh dipadam. Hentikan jualan di skrin jualan tiket, kemudian padam acara.",
   "page.external.edit.events.deleteOwnerOnly": "Hanya pemilik halaman boleh memadam acara yang mempunyai pesanan tiket.",
+  "page.external.edit.events.editLockedTitle": "Acara ini tidak boleh disunting",
+  "page.external.edit.events.editFormerOwnerSold": "Acara ini telah tamat dan pemilik terdahulu telah menjual tiketnya, jadi butirannya tidak boleh disunting. Anda boleh menambahnya ke garis masa dan menyunting garis masa.",
   "page.external.edit.events.deleteRequestDescription": "Acara ini mempunyai jualan yang belum dibayar keluar, atau bayaran dan bayaran balik yang masih berjalan. Apabila disimpan, pemadaman bermula: acara disembunyikan daripada halaman awam dan jualan dihentikan. Acara akan dipadam secara automatik selepas bayaran keluar dan bayaran balik selesai. Sehingga itu, anda boleh membatalkan pemadaman.",
   "page.external.edit.events.removed.title": "Acara yang dipadam",
   "page.external.edit.events.removed.description": "Anda boleh memulihkan acara yang dipadam. Acara yang sedang dipadam akan dipadam secara automatik selepas bayaran keluar dan bayaran balik selesai.",

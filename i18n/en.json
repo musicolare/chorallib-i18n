@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "Links issued earlier. They can be used until they expire.",
   "page.external.edit.events.deleteOnSale": "Events with tickets on sale can't be deleted. Stop sales on the ticket sales screen, then delete the event.",
   "page.external.edit.events.deleteOwnerOnly": "Only the page owner can delete events that have ticket orders.",
+  "page.external.edit.events.editLockedTitle": "This event can't be edited",
+  "page.external.edit.events.editFormerOwnerSold": "This event has ended and the previous owner sold tickets for it, so its details can't be edited. You can add it to the timeline and edit the timeline.",
   "page.external.edit.events.deleteRequestDescription": "This event has sales not yet paid out, or payments and refunds still in progress. When you save, deletion starts: the event is hidden from public pages and sales stop. It's deleted automatically once payouts and refunds are finished. Until then, you can cancel the deletion.",
   "page.external.edit.events.removed.title": "Deleted events",
   "page.external.edit.events.removed.description": "You can restore deleted events. Events being deleted are deleted automatically once payouts and refunds are finished.",

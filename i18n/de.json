@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "Früher erstellte Links. Sie können bis zum Ablauf verwendet werden.",
   "page.external.edit.events.deleteOnSale": "Veranstaltungen mit Tickets im Verkauf können nicht gelöscht werden. Beende den Verkauf in der Ticketverwaltung und lösche die Veranstaltung danach.",
   "page.external.edit.events.deleteOwnerOnly": "Veranstaltungen mit Ticketbestellungen kann nur der Inhaber der Seite löschen.",
+  "page.external.edit.events.editLockedTitle": "Diese Veranstaltung kann nicht bearbeitet werden",
+  "page.external.edit.events.editFormerOwnerSold": "Diese Veranstaltung ist beendet und der frühere Inhaber hat Tickets dafür verkauft, daher können ihre Angaben nicht bearbeitet werden. Du kannst sie zur Chronik hinzufügen und die Chronik bearbeiten.",
   "page.external.edit.events.deleteRequestDescription": "Diese Veranstaltung hat noch nicht ausgezahlte Einnahmen oder laufende Zahlungen und Erstattungen. Beim Speichern beginnt die Löschung: Die Veranstaltung wird von öffentlichen Seiten entfernt und der Verkauf gestoppt. Sie wird automatisch gelöscht, sobald Auszahlungen und Erstattungen abgeschlossen sind. Bis dahin kannst du die Löschung abbrechen.",
   "page.external.edit.events.removed.title": "Gelöschte Veranstaltungen",
   "page.external.edit.events.removed.description": "Gelöschte Veranstaltungen können wiederhergestellt werden. Veranstaltungen in Löschung werden automatisch gelöscht, sobald Auszahlungen und Erstattungen abgeschlossen sind.",

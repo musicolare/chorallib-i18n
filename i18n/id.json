@@ -2321,6 +2321,8 @@
   "tickets.staffLinks.legacyNote": "Tautan yang dibuat sebelumnya. Dapat digunakan sampai kedaluwarsa.",
   "page.external.edit.events.deleteOnSale": "Acara dengan tiket yang sedang dijual tidak dapat dihapus. Hentikan penjualan di layar penjualan tiket, lalu hapus acara.",
   "page.external.edit.events.deleteOwnerOnly": "Hanya pemilik halaman yang bisa menghapus acara yang memiliki pesanan tiket.",
+  "page.external.edit.events.editLockedTitle": "Acara ini tidak dapat diedit",
+  "page.external.edit.events.editFormerOwnerSold": "Acara ini sudah berakhir dan pemilik sebelumnya menjual tiketnya, jadi detailnya tidak dapat diedit. Anda bisa menambahkannya ke lini masa dan mengedit lini masa.",
   "page.external.edit.events.deleteRequestDescription": "Acara ini memiliki penjualan yang belum dicairkan, atau pembayaran dan pengembalian dana yang masih berjalan. Saat disimpan, penghapusan dimulai: acara disembunyikan dari halaman publik dan penjualan dihentikan. Acara akan dihapus otomatis setelah pencairan dan pengembalian dana selesai. Sampai saat itu, kamu bisa membatalkan penghapusan.",
   "page.external.edit.events.removed.title": "Acara yang dihapus",
   "page.external.edit.events.removed.description": "Kamu bisa memulihkan acara yang dihapus. Acara yang sedang dihapus akan dihapus otomatis setelah pencairan dan pengembalian dana selesai.",

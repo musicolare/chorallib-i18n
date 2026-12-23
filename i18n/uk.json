@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "Комісія ChoralLib ({amount}) не повертається, тому баланс Stripe став від'ємним на цю суму. Від'ємну суму буде вираховано з продажів наступного заходу вашої сторінки.",
   "tickets.overview.noPayout": "Виплати немає (скасовано)",
   "tickets.overview.noPayoutDeleted": "Виплати немає (видалено)",
+  "tickets.overview.noPayoutRecord": "Виплати немає",
   "tickets.overview.payoutDeducted": "Оскільки після скасування або повернень попереднього заходу баланс Stripe був від'ємним, із цієї виплати вираховано {amount}.",
   "tickets.overview.stepDone": "Готово",
   "tickets.overview.toCancel": "Потрібно скасувати виступ?",

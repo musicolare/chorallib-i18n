@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "لا تُستردّ رسوم ChoralLib ‏({amount})، لذلك أصبح رصيدك في Stripe سالبًا بهذا المبلغ. سيُخصم المبلغ السالب من مبيعات الفعالية التالية لصفحتك.",
   "tickets.overview.noPayout": "لا يوجد تحويل (ملغى)",
   "tickets.overview.noPayoutDeleted": "لا يوجد تحويل (محذوفة)",
+  "tickets.overview.noPayoutRecord": "لا يوجد تحويل",
   "tickets.overview.payoutDeducted": "نظرًا لأن رصيدك في Stripe كان سالبًا بعد إلغاء فعالية سابقة أو استرداد مبالغها، خُصم {amount} من هذا التحويل.",
   "tickets.overview.stepDone": "تم",
   "tickets.overview.toCancel": "هل تحتاج إلى إلغاء العرض؟",

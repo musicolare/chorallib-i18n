@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "ChoralLib's fee ({amount}) is not refunded, so your Stripe balance went negative by that amount. The negative amount will be deducted from the sales of your page's next event.",
   "tickets.overview.noPayout": "No payout (canceled)",
   "tickets.overview.noPayoutDeleted": "No payout (deleted)",
+  "tickets.overview.noPayoutRecord": "No payout",
   "tickets.overview.payoutDeducted": "Because your Stripe balance was negative after a previous event's cancellation or refunds, {amount} was deducted from this payout.",
   "tickets.overview.stepDone": "Done",
   "tickets.overview.toCancel": "Need to cancel the performance?",

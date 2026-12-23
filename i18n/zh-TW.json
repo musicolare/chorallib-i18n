@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "ChoralLib 的手續費（{amount}）不予退還，因此您的 Stripe 餘額出現了該金額的負數。負數部分將從本頁面下一場演出的銷售額中扣除。",
   "tickets.overview.noPayout": "無匯款（已取消）",
   "tickets.overview.noPayoutDeleted": "無匯款（已刪除）",
+  "tickets.overview.noPayoutRecord": "無匯款",
   "tickets.overview.payoutDeducted": "由於先前演出的取消或退款導致您的 Stripe 餘額為負數，本次撥款已扣除 {amount}。",
   "tickets.overview.stepDone": "已完成",
   "tickets.overview.toCancel": "如需取消演出，請點擊此處",

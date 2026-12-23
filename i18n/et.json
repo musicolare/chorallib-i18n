@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "ChoralLibi tasu ({amount}) tagasi ei maksta, mistõttu läks teie Stripe'i saldo selle summa võrra miinusesse. Miinussumma arvatakse maha teie lehe järgmise ürituse müügitulust.",
   "tickets.overview.noPayout": "Väljamakset ei tehta (tühistatud)",
   "tickets.overview.noPayoutDeleted": "Väljamakset ei tehta (kustutatud)",
+  "tickets.overview.noPayoutRecord": "Väljamakset ei tehta",
   "tickets.overview.payoutDeducted": "Kuna teie Stripe'i saldo oli eelmise ürituse tühistamise või tagasimaksete järel miinuses, arvati sellest väljamaksest maha {amount}.",
   "tickets.overview.stepDone": "Tehtud",
   "tickets.overview.toCancel": "Kas peate kontserdi tühistama?",

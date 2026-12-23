@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "La commissione di ChoralLib ({amount}) non viene rimborsata, quindi il tuo saldo Stripe è diventato negativo di tale importo. L'importo negativo verrà detratto dalle vendite del prossimo evento della tua pagina.",
   "tickets.overview.noPayout": "Nessun accredito (annullato)",
   "tickets.overview.noPayoutDeleted": "Nessun accredito (eliminato)",
+  "tickets.overview.noPayoutRecord": "Nessun accredito",
   "tickets.overview.payoutDeducted": "Poiché il tuo saldo Stripe era negativo dopo l'annullamento o i rimborsi di un evento precedente, sono stati detratti {amount} da questo versamento.",
   "tickets.overview.stepDone": "Fatto",
   "tickets.overview.toCancel": "Devi annullare il concerto?",

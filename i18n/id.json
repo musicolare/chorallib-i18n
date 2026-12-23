@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "Biaya ChoralLib ({amount}) tidak dikembalikan, sehingga saldo Stripe Anda menjadi negatif sebesar jumlah tersebut. Jumlah negatif akan dipotong dari penjualan acara berikutnya di halaman Anda.",
   "tickets.overview.noPayout": "Tidak ada transfer (dibatalkan)",
   "tickets.overview.noPayoutDeleted": "Tidak ada transfer (dihapus)",
+  "tickets.overview.noPayoutRecord": "Tidak ada transfer",
   "tickets.overview.payoutDeducted": "Karena saldo Stripe Anda negatif setelah pembatalan atau pengembalian dana acara sebelumnya, {amount} dipotong dari pencairan ini.",
   "tickets.overview.stepDone": "Selesai",
   "tickets.overview.toCancel": "Perlu membatalkan konser?",

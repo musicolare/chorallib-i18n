@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "ChoralLib の手数料（{amount}）は返金されないため、Stripe の残高がその分マイナスになりました。マイナスの分は、このページの次の公演の売上から差し引きます。",
   "tickets.overview.noPayout": "入金はありません（中止）",
   "tickets.overview.noPayoutDeleted": "入金はありません（削除）",
+  "tickets.overview.noPayoutRecord": "入金はありません",
   "tickets.overview.payoutDeducted": "前の公演の中止・払い戻しで Stripe の残高がマイナスだったため、{amount} を差し引いて入金しました。",
   "tickets.overview.stepDone": "済み",
   "tickets.overview.toCancel": "公演を中止する場合はこちら",

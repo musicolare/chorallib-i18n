@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "ChoralLib 수수료({amount})는 환불되지 않으므로, Stripe 잔액이 그만큼 마이너스가 되었습니다. 마이너스 금액은 이 페이지의 다음 공연 매출에서 차감합니다.",
   "tickets.overview.noPayout": "입금 없음(취소)",
   "tickets.overview.noPayoutDeleted": "입금 없음(삭제)",
+  "tickets.overview.noPayoutRecord": "입금 없음",
   "tickets.overview.payoutDeducted": "이전 공연의 중지·환불로 Stripe 잔액이 마이너스였기 때문에 {amount}을(를) 차감하고 지급했습니다.",
   "tickets.overview.stepDone": "완료",
   "tickets.overview.toCancel": "공연을 취소하려면 여기를 누르세요",

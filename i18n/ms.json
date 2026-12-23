@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "Yuran ChoralLib ({amount}) tidak dipulangkan, jadi baki Stripe anda telah menjadi negatif sebanyak jumlah itu. Jumlah negatif akan ditolak daripada jualan acara seterusnya di halaman anda.",
   "tickets.overview.noPayout": "Tiada pemindahan (dibatalkan)",
   "tickets.overview.noPayoutDeleted": "Tiada pemindahan (dipadam)",
+  "tickets.overview.noPayoutRecord": "Tiada pemindahan",
   "tickets.overview.payoutDeducted": "Oleh sebab baki Stripe anda negatif selepas pembatalan atau bayaran balik acara sebelumnya, {amount} telah ditolak daripada pembayaran ini.",
   "tickets.overview.stepDone": "Selesai",
   "tickets.overview.toCancel": "Perlu membatalkan konsert?",

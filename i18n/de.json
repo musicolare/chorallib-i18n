@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "Die Gebühr von ChoralLib ({amount}) wird nicht erstattet, daher ist dein Stripe-Guthaben um diesen Betrag negativ geworden. Der negative Betrag wird von den Einnahmen der nächsten Veranstaltung deiner Seite abgezogen.",
   "tickets.overview.noPayout": "Keine Auszahlung (abgesagt)",
   "tickets.overview.noPayoutDeleted": "Keine Auszahlung (gelöscht)",
+  "tickets.overview.noPayoutRecord": "Keine Auszahlung",
   "tickets.overview.payoutDeducted": "Da dein Stripe-Guthaben nach der Absage oder den Rückerstattungen einer früheren Veranstaltung negativ war, wurden {amount} von dieser Auszahlung abgezogen.",
   "tickets.overview.stepDone": "Erledigt",
   "tickets.overview.toCancel": "Musst du die Aufführung absagen?",

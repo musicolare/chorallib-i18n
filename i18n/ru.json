@@ -1899,6 +1899,7 @@
   "tickets.overview.negativeNet": "Комиссия ChoralLib ({amount}) не возвращается, поэтому баланс Stripe стал отрицательным на эту сумму. Отрицательная сумма будет вычтена из продаж следующего мероприятия вашей страницы.",
   "tickets.overview.noPayout": "Выплаты нет (отменено)",
   "tickets.overview.noPayoutDeleted": "Выплаты нет (удалено)",
+  "tickets.overview.noPayoutRecord": "Выплаты нет",
   "tickets.overview.payoutDeducted": "Поскольку после отмены или возвратов предыдущего мероприятия баланс Stripe был отрицательным, из этой выплаты вычтено {amount}.",
   "tickets.overview.stepDone": "Готово",
   "tickets.overview.toCancel": "Нужно отменить выступление?",

@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "Edit pemberitahuan",
   "tickets.setup.legalCreate": "Buat pemberitahuan",
   "tickets.events.next.canceled": "Konser dibatalkan. Tiket yang sudah dibayar dikembalikan dananya secara otomatis.",
+  "tickets.events.next.formerOwner": "Pemilik sebelumnya menjual tiket acara ini. Anda hanya bisa membaca catatan penjualan dan pembeli.",
   "tickets.events.next.ended": "Konser telah selesai. Sampai hasil penjualan ditransfer, Anda masih bisa memakai daftar peserta dan pengembalian dana.",
   "tickets.events.next.salesEnded": "Penjualan telah berakhir. Untuk tetap menjual setelah pertunjukan dimulai, atur akhir penjualan jenis tiket paling lambat saat pertunjukan berakhir.",
   "tickets.events.lockedAfterEnd": "Pertunjukan sudah selesai, jadi jenis tiket, kupon, dan pengaturan penjualan tidak dapat diubah lagi. Anda masih dapat melakukan pengembalian dana dan mengirim email kepada pembeli.",
@@ -1898,6 +1899,7 @@
   "tickets.overview.negativeNet": "Biaya ChoralLib ({amount}) tidak dikembalikan, sehingga saldo Stripe Anda menjadi negatif sebesar jumlah tersebut. Jumlah negatif akan dipotong dari penjualan acara berikutnya di halaman Anda.",
   "tickets.overview.noPayout": "Tidak ada transfer (dibatalkan)",
   "tickets.overview.noPayoutDeleted": "Tidak ada transfer (dihapus)",
+  "tickets.overview.noPayoutRecord": "Tidak ada transfer",
   "tickets.overview.payoutDeducted": "Karena saldo Stripe Anda negatif setelah pembatalan atau pengembalian dana acara sebelumnya, {amount} dipotong dari pencairan ini.",
   "tickets.overview.stepDone": "Selesai",
   "tickets.overview.toCancel": "Perlu membatalkan konser?",
@@ -2334,6 +2336,7 @@
   "page.external.edit.events.removed.error": "Acara tidak dapat dikembalikan. Muat ulang halaman.",
   "tickets.sales.error.eventDeleteRequested": "Penjualan tidak dapat dilanjutkan selama acara sedang dihapus",
   "tickets.eventDeleted.notice": "Acara ini telah dihapus. Kamu bisa membaca catatan penjualan dan pembeli, tetapi tidak bisa menjual, mengembalikan dana, atau membuat perubahan lain. Kamu bisa memulihkannya dari \"Acara\" di editor halaman resmi.",
+  "tickets.formerOwnerEvent.notice": "Pemilik sebelumnya menjual tiket acara ini. Anda bisa membaca catatan penjualan dan pembeli, tetapi tidak bisa menjual, mengembalikan dana, mengirim email kepada pembeli, atau membuat perubahan lain.",
   "tickets.eventDeleteRequest.notice": "Acara ini sedang dihapus. Penjualan tidak dapat dilanjutkan, tetapi pencairan, pengembalian dana, pemberitahuan kepada pembeli, dan check-in tetap berjalan. Acara akan dihapus otomatis setelah pencairan dan pengembalian dana selesai.",
   "tickets.events.deleteRequested": "Sedang dihapus",
   "tickets.deletedEvents.title": "Acara yang dihapus"

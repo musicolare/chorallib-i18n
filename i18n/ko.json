@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "표기 편집",
   "tickets.setup.legalCreate": "표기 등록",
   "tickets.events.next.canceled": "공연을 취소했습니다. 결제 완료된 티켓은 자동으로 환불됩니다.",
+  "tickets.events.next.formerOwner": "이전 소유자가 티켓을 판매한 이벤트입니다. 매출과 구매자 기록만 볼 수 있습니다.",
   "tickets.events.next.ended": "공연이 끝났습니다. 판매 대금이 입금될 때까지 명단과 환불을 사용할 수 있습니다.",
   "tickets.events.next.salesEnded": "판매가 끝났습니다. 공연 시작 후에도 판매하려면 티켓 종류의 판매 종료를 공연이 끝나는 시각까지의 일시로 설정하세요.",
   "tickets.events.lockedAfterEnd": "공연이 끝나 티켓 종류, 쿠폰, 판매 설정을 더 이상 변경할 수 없습니다. 환불과 구매자에게 이메일 보내기는 계속 사용할 수 있습니다.",
@@ -1898,6 +1899,7 @@
   "tickets.overview.negativeNet": "ChoralLib 수수료({amount})는 환불되지 않으므로, Stripe 잔액이 그만큼 마이너스가 되었습니다. 마이너스 금액은 이 페이지의 다음 공연 매출에서 차감합니다.",
   "tickets.overview.noPayout": "입금 없음(취소)",
   "tickets.overview.noPayoutDeleted": "입금 없음(삭제)",
+  "tickets.overview.noPayoutRecord": "입금 없음",
   "tickets.overview.payoutDeducted": "이전 공연의 중지·환불로 Stripe 잔액이 마이너스였기 때문에 {amount}을(를) 차감하고 지급했습니다.",
   "tickets.overview.stepDone": "완료",
   "tickets.overview.toCancel": "공연을 취소하려면 여기를 누르세요",
@@ -2334,6 +2336,7 @@
   "page.external.edit.events.removed.error": "이벤트를 되돌리지 못했습니다. 페이지를 새로고침해 주세요.",
   "tickets.sales.error.eventDeleteRequested": "이벤트 삭제 절차 중에는 판매를 재개할 수 없습니다",
   "tickets.eventDeleted.notice": "이 이벤트는 삭제되었습니다. 매출과 구매자 기록은 볼 수 있지만 판매나 환불 등은 할 수 없습니다. 공식 페이지 편집의 '이벤트'에서 복원할 수 있습니다.",
+  "tickets.formerOwnerEvent.notice": "이전 소유자가 티켓을 판매한 이벤트입니다. 매출과 구매자 기록은 볼 수 있지만 판매, 환불, 구매자에게 메일 보내기 등은 할 수 없습니다.",
   "tickets.eventDeleteRequest.notice": "이 이벤트는 삭제 절차 중입니다. 판매는 재개할 수 없지만 입금, 환불, 구매자 안내, 입장 확인은 계속됩니다. 입금과 환불이 끝나면 자동으로 삭제됩니다.",
   "tickets.events.deleteRequested": "삭제 절차 진행 중",
   "tickets.deletedEvents.title": "삭제한 이벤트"

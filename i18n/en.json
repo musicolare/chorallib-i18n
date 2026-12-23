@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "Edit notice",
   "tickets.setup.legalCreate": "Create notice",
   "tickets.events.next.canceled": "This performance was canceled. Paid tickets are refunded automatically.",
+  "tickets.events.next.formerOwner": "The previous owner sold tickets for this event. You can only read its sales and buyer records.",
   "tickets.events.next.ended": "The performance has ended. You can use the buyer list and refunds until the payout.",
   "tickets.events.next.salesEnded": "Sales have ended. To keep selling after the start, set the ticket types' sales end to a time no later than the end of the performance.",
   "tickets.events.lockedAfterEnd": "The performance has ended, so ticket types, coupons, and sales settings can no longer be changed. You can still issue refunds and email buyers.",
@@ -1898,6 +1899,7 @@
   "tickets.overview.negativeNet": "ChoralLib's fee ({amount}) is not refunded, so your Stripe balance went negative by that amount. The negative amount will be deducted from the sales of your page's next event.",
   "tickets.overview.noPayout": "No payout (canceled)",
   "tickets.overview.noPayoutDeleted": "No payout (deleted)",
+  "tickets.overview.noPayoutRecord": "No payout",
   "tickets.overview.payoutDeducted": "Because your Stripe balance was negative after a previous event's cancellation or refunds, {amount} was deducted from this payout.",
   "tickets.overview.stepDone": "Done",
   "tickets.overview.toCancel": "Need to cancel the performance?",
@@ -2334,6 +2336,7 @@
   "page.external.edit.events.removed.error": "Couldn't bring the event back. Please reload the page.",
   "tickets.sales.error.eventDeleteRequested": "Sales can't be resumed while the event is being deleted",
   "tickets.eventDeleted.notice": "This event has been deleted. You can read the sales and buyer records, but you can't sell, refund, or make other changes. You can restore it from \"Events\" on the official page editor.",
+  "tickets.formerOwnerEvent.notice": "The previous owner sold tickets for this event. You can read the sales and buyer records, but you can't sell, refund, email buyers, or make other changes.",
   "tickets.eventDeleteRequest.notice": "This event is being deleted. You can't resume sales, but payouts, refunds, notices to buyers, and check-in continue. The event is deleted automatically once payouts and refunds are finished.",
   "tickets.events.deleteRequested": "Deletion in progress",
   "tickets.deletedEvents.title": "Deleted events"

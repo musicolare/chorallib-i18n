@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "Muuda müüja andmeid",
   "tickets.setup.legalCreate": "Sisesta müüja andmed",
   "tickets.events.next.canceled": "See kontsert tühistati. Tasuliste piletite raha makstakse automaatselt tagasi.",
+  "tickets.events.next.formerOwner": "Eelmine omanik müüs sellele üritusele pileteid. Saad ainult lugeda müügi- ja ostjaandmeid.",
   "tickets.events.next.ended": "Kontsert on lõppenud. Ostjate nimekirja ja tagasimakseid saate kasutada kuni väljamakseni.",
   "tickets.events.next.salesEnded": "Müük on lõppenud. Et müüa ka pärast algust, määrake piletitüüpide müügi lõpp hiljemalt kontserdi lõpuks.",
   "tickets.events.lockedAfterEnd": "Etendus on lõppenud, seega ei saa piletitüüpe, kuponge ega müügiseadeid enam muuta. Raha tagastamine ja ostjatele e-kirjade saatmine on endiselt võimalik.",
@@ -1898,6 +1899,7 @@
   "tickets.overview.negativeNet": "ChoralLibi tasu ({amount}) tagasi ei maksta, mistõttu läks teie Stripe'i saldo selle summa võrra miinusesse. Miinussumma arvatakse maha teie lehe järgmise ürituse müügitulust.",
   "tickets.overview.noPayout": "Väljamakset ei tehta (tühistatud)",
   "tickets.overview.noPayoutDeleted": "Väljamakset ei tehta (kustutatud)",
+  "tickets.overview.noPayoutRecord": "Väljamakset ei tehta",
   "tickets.overview.payoutDeducted": "Kuna teie Stripe'i saldo oli eelmise ürituse tühistamise või tagasimaksete järel miinuses, arvati sellest väljamaksest maha {amount}.",
   "tickets.overview.stepDone": "Tehtud",
   "tickets.overview.toCancel": "Kas peate kontserdi tühistama?",
@@ -2334,6 +2336,7 @@
   "page.external.edit.events.removed.error": "Üritust ei õnnestunud tagasi tuua. Laadi leht uuesti.",
   "tickets.sales.error.eventDeleteRequested": "Müüki ei saa jätkata, kuni üritust kustutatakse",
   "tickets.eventDeleted.notice": "See üritus on kustutatud. Müügi- ja ostjaandmeid saad lugeda, kuid müüa, raha tagastada ega muid muudatusi teha ei saa. Selle saad taastada ametliku lehe redaktori jaotisest „Üritused“.",
+  "tickets.formerOwnerEvent.notice": "Eelmine omanik müüs sellele üritusele pileteid. Müügi- ja ostjaandmeid saad lugeda, kuid müüa, raha tagastada, ostjatele e-kirju saata ega muid muudatusi teha ei saa.",
   "tickets.eventDeleteRequest.notice": "Seda üritust kustutatakse. Müüki ei saa jätkata, kuid väljamaksed, tagasimaksed, teated ostjatele ja sisenemise kontroll jätkuvad. See kustutatakse automaatselt, kui väljamaksed ja tagasimaksed on lõppenud.",
   "tickets.events.deleteRequested": "Kustutamine on pooleli",
   "tickets.deletedEvents.title": "Kustutatud üritused"

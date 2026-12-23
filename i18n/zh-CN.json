@@ -1781,6 +1781,7 @@
   "tickets.setup.legalEdit": "编辑标示",
   "tickets.setup.legalCreate": "登记标示",
   "tickets.events.next.canceled": "演出已取消。已付款的门票将自动退款。",
+  "tickets.events.next.formerOwner": "此活动的门票由前任所有者售出。只能查看销售和购买者记录。",
   "tickets.events.next.ended": "演出已结束。在销售款汇出之前，仍可使用名单和退款功能。",
   "tickets.events.next.salesEnded": "销售已结束。如需在演出开始后继续销售，请将票种的销售结束设为不晚于演出结束的时间。",
   "tickets.events.lockedAfterEnd": "演出已结束，门票类型、优惠券和销售设置无法再更改。仍可以退款和给购买者发送邮件。",
@@ -1898,6 +1899,7 @@
   "tickets.overview.negativeNet": "ChoralLib 的手续费（{amount}）不予退还，因此您的 Stripe 余额出现了该金额的负数。负数部分将从本页面下一场演出的销售额中扣除。",
   "tickets.overview.noPayout": "无汇款（已取消）",
   "tickets.overview.noPayoutDeleted": "无汇款（已删除）",
+  "tickets.overview.noPayoutRecord": "无汇款",
   "tickets.overview.payoutDeducted": "由于之前演出的取消或退款导致您的 Stripe 余额为负数，本次付款已扣除 {amount}。",
   "tickets.overview.stepDone": "已完成",
   "tickets.overview.toCancel": "如需取消演出，请点击此处",
@@ -2334,6 +2336,7 @@
   "page.external.edit.events.removed.error": "无法恢复活动。请重新加载页面。",
   "tickets.sales.error.eventDeleteRequested": "活动正在删除，无法恢复售票",
   "tickets.eventDeleted.notice": "此活动已删除。可以查看销售和购买者记录，但无法售票、退款或进行其他操作。可在官方页面编辑的“活动”中恢复。",
+  "tickets.formerOwnerEvent.notice": "此活动的门票由前任所有者售出。可以查看销售和购买者记录，但无法售票、退款、给购买者发送邮件或进行其他操作。",
   "tickets.eventDeleteRequest.notice": "此活动正在删除。无法恢复售票，但入账、退款、给购买者的通知和入场核验会继续。入账和退款完成后会自动删除。",
   "tickets.events.deleteRequested": "删除中",
   "tickets.deletedEvents.title": "已删除的活动"

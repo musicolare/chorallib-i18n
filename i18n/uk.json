@@ -1125,6 +1125,8 @@
   "page.external.edit.notify.skip": "Пропустити",
   "page.external.edit.notify.sending": "Надсилання...",
   "page.external.edit.notify.sent": "Повідомлення надіслано",
+  "page.external.edit.notify.failed": "Зміни збережено, але повідомити підписників не вдалося",
+  "page.external.edit.notify.partial": "Зміни збережено, але деякі повідомлення не вдалося надіслати:",
   "page.external.display.events": "Заходи",
   "page.external.display.events.upcoming": "Майбутні заходи",
   "page.external.display.events.past": "Минулі заходи",

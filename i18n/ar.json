@@ -1125,6 +1125,8 @@
   "page.external.edit.notify.skip": "تخطي",
   "page.external.edit.notify.sending": "جارٍ الإرسال...",
   "page.external.edit.notify.sent": "تم إرسال الإشعار",
+  "page.external.edit.notify.failed": "تم حفظ التغييرات، ولكن تعذّر إشعار المتابعين",
+  "page.external.edit.notify.partial": "تم حفظ التغييرات، ولكن تعذّر إرسال بعض الإشعارات:",
   "page.external.display.events": "الفعاليات",
   "page.external.display.events.upcoming": "فعاليات قادمة",
   "page.external.display.events.past": "فعاليات سابقة",

@@ -1125,6 +1125,8 @@
   "page.external.edit.notify.skip": "Überspringen",
   "page.external.edit.notify.sending": "Wird gesendet...",
   "page.external.edit.notify.sent": "Benachrichtigung gesendet",
+  "page.external.edit.notify.failed": "Änderungen gespeichert, aber die Follower konnten nicht benachrichtigt werden",
+  "page.external.edit.notify.partial": "Änderungen gespeichert, aber einige Benachrichtigungen konnten nicht gesendet werden:",
   "page.external.display.events": "Veranstaltungen",
   "page.external.display.events.upcoming": "Kommende Veranstaltungen",
   "page.external.display.events.past": "Vergangene Veranstaltungen",

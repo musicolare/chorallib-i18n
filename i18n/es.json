@@ -1125,6 +1125,8 @@
   "page.external.edit.notify.skip": "Omitir",
   "page.external.edit.notify.sending": "Enviando...",
   "page.external.edit.notify.sent": "Notificación enviada",
+  "page.external.edit.notify.failed": "Se guardaron los cambios, pero no se pudo notificar a los seguidores",
+  "page.external.edit.notify.partial": "Se guardaron los cambios, pero no se pudieron enviar algunas notificaciones:",
   "page.external.display.events": "Eventos",
   "page.external.display.events.upcoming": "Próximos eventos",
   "page.external.display.events.past": "Eventos pasados",

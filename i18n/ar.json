@@ -1127,6 +1127,7 @@
   "page.external.edit.notify.sent": "تم إرسال الإشعار",
   "page.external.edit.notify.failed": "تم حفظ التغييرات، ولكن تعذّر إشعار المتابعين",
   "page.external.edit.notify.partial": "تم حفظ التغييرات، ولكن تعذّر إرسال بعض الإشعارات:",
+  "page.external.edit.notify.resend": "إعادة الإرسال",
   "page.external.display.events": "الفعاليات",
   "page.external.display.events.upcoming": "فعاليات قادمة",
   "page.external.display.events.past": "فعاليات سابقة",

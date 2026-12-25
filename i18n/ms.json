@@ -1127,6 +1127,7 @@
   "page.external.edit.notify.sent": "Pemberitahuan dihantar",
   "page.external.edit.notify.failed": "Perubahan disimpan, tetapi pemberitahuan tidak dapat dihantar kepada pengikut",
   "page.external.edit.notify.partial": "Perubahan disimpan, tetapi beberapa pemberitahuan tidak dapat dihantar:",
+  "page.external.edit.notify.resend": "Hantar semula",
   "page.external.display.events": "Acara",
   "page.external.display.events.upcoming": "Acara Akan Datang",
   "page.external.display.events.past": "Acara Sudah Berlalu",

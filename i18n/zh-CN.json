@@ -1127,6 +1127,7 @@
   "page.external.edit.notify.sent": "通知已发送",
   "page.external.edit.notify.failed": "更改已保存，但未能通知关注者",
   "page.external.edit.notify.partial": "更改已保存，但部分通知未能发送：",
+  "page.external.edit.notify.resend": "重新发送",
   "page.external.display.events": "活动",
   "page.external.display.events.upcoming": "即将举办的活动",
   "page.external.display.events.past": "往期活动",

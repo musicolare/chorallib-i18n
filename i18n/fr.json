@@ -1127,6 +1127,7 @@
   "page.external.edit.notify.sent": "Notification envoyée",
   "page.external.edit.notify.failed": "Modifications enregistrées, mais les abonnés n'ont pas pu être notifiés",
   "page.external.edit.notify.partial": "Modifications enregistrées, mais certaines notifications n'ont pas pu être envoyées :",
+  "page.external.edit.notify.resend": "Renvoyer",
   "page.external.display.events": "Événements",
   "page.external.display.events.upcoming": "Événements à venir",
   "page.external.display.events.past": "Événements passés",

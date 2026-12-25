@@ -1127,6 +1127,7 @@
   "page.external.edit.notify.sent": "Повідомлення надіслано",
   "page.external.edit.notify.failed": "Зміни збережено, але повідомити підписників не вдалося",
   "page.external.edit.notify.partial": "Зміни збережено, але деякі повідомлення не вдалося надіслати:",
+  "page.external.edit.notify.resend": "Надіслати ще раз",
   "page.external.display.events": "Заходи",
   "page.external.display.events.upcoming": "Майбутні заходи",
   "page.external.display.events.past": "Минулі заходи",

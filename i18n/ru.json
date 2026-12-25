@@ -1127,6 +1127,7 @@
   "page.external.edit.notify.sent": "Уведомление отправлено",
   "page.external.edit.notify.failed": "Изменения сохранены, но уведомить подписчиков не удалось",
   "page.external.edit.notify.partial": "Изменения сохранены, но некоторые уведомления отправить не удалось:",
+  "page.external.edit.notify.resend": "Отправить снова",
   "page.external.display.events": "Мероприятия",
   "page.external.display.events.upcoming": "Предстоящие мероприятия",
   "page.external.display.events.past": "Прошедшие мероприятия",

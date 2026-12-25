@@ -1125,6 +1125,8 @@
   "page.external.edit.notify.skip": "건너뛰기",
   "page.external.edit.notify.sending": "전송 중...",
   "page.external.edit.notify.sent": "알림이 전송되었습니다",
+  "page.external.edit.notify.failed": "변경사항은 저장되었지만 팔로워에게 알림을 보내지 못했습니다",
+  "page.external.edit.notify.partial": "변경사항은 저장되었지만 일부 알림을 보내지 못했습니다:",
   "page.external.display.events": "이벤트",
   "page.external.display.events.upcoming": "예정된 이벤트",
   "page.external.display.events.past": "지난 이벤트",

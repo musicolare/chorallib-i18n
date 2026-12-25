@@ -1125,6 +1125,8 @@
   "page.external.edit.notify.skip": "Lewati",
   "page.external.edit.notify.sending": "Mengirim...",
   "page.external.edit.notify.sent": "Notifikasi terkirim",
+  "page.external.edit.notify.failed": "Perubahan disimpan, tetapi notifikasi tidak dapat dikirim ke pengikut",
+  "page.external.edit.notify.partial": "Perubahan disimpan, tetapi beberapa notifikasi tidak dapat dikirim:",
   "page.external.display.events": "Acara",
   "page.external.display.events.upcoming": "Acara Mendatang",
   "page.external.display.events.past": "Acara Sebelumnya",

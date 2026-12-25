@@ -1125,6 +1125,8 @@
   "page.external.edit.notify.skip": "スキップ",
   "page.external.edit.notify.sending": "送信中...",
   "page.external.edit.notify.sent": "通知を送信しました",
+  "page.external.edit.notify.failed": "変更を保存しましたが、フォロワーに通知を送信できませんでした",
+  "page.external.edit.notify.partial": "変更を保存しましたが、一部の通知を送信できませんでした:",
   "page.external.display.events": "イベント",
   "page.external.display.events.upcoming": "今後のイベント",
   "page.external.display.events.past": "過去のイベント",

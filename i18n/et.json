@@ -1125,6 +1125,8 @@
   "page.external.edit.notify.skip": "Jäta vahele",
   "page.external.edit.notify.sending": "Saatmine...",
   "page.external.edit.notify.sent": "Teavitus on saadetud",
+  "page.external.edit.notify.failed": "Muudatused salvestati, kuid jälgijaid ei õnnestunud teavitada",
+  "page.external.edit.notify.partial": "Muudatused salvestati, kuid mõnda teavitust ei õnnestunud saata:",
   "page.external.display.events": "Üritused",
   "page.external.display.events.upcoming": "Eelseisvad üritused",
   "page.external.display.events.past": "Möödunud üritused",

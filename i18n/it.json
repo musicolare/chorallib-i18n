@@ -1125,6 +1125,8 @@
   "page.external.edit.notify.skip": "Salta",
   "page.external.edit.notify.sending": "Invio in corso...",
   "page.external.edit.notify.sent": "Notifica inviata",
+  "page.external.edit.notify.failed": "Modifiche salvate, ma non è stato possibile inviare la notifica ai follower",
+  "page.external.edit.notify.partial": "Modifiche salvate, ma non è stato possibile inviare alcune notifiche:",
   "page.external.display.events": "Eventi",
   "page.external.display.events.upcoming": "Prossimi eventi",
   "page.external.display.events.past": "Eventi passati",

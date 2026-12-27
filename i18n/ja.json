@@ -1651,6 +1651,8 @@
   "tickets.order.ticketStatus.refunded": "払い戻し済みのため使えません",
   "tickets.order.ticketStatus.canceled": "取り消されたため使えません",
   "tickets.order.sellerNote": "チケットの販売者は {pageName} です。公演の内容・変更・中止・払い戻しについては、販売者の表記をご確認ください。",
+  "tickets.order.sellerLeft": "このチケットの販売者は {pageName} のページの管理を離れました。そのため、販売者の連絡先は公開していません。チケットについてのお問い合わせは公演名と公演日を添えて ChoralLib にお送りください。",
+  "tickets.order.sellerLeft.contact": "ChoralLib に問い合わせる",
   "tickets.legal.public.serviceContact": "ChoralLib（プラットフォーム運営者）の住所・電話番号を連絡先としています。販売者へのご連絡は ChoralLib が取り次ぎます。",
   "tickets.legal.public.serviceContactLink": "運営者の情報",
   "tickets.legal.public.price": "販売価格",

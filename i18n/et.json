@@ -1651,6 +1651,8 @@
   "tickets.order.ticketStatus.refunded": "Tagasi makstud, ei kehti enam",
   "tickets.order.ticketStatus.canceled": "Tühistatud, ei kehti enam",
   "tickets.order.sellerNote": "Nende piletite müüja on {pageName}. Üksikasjad muudatuste, tühistamise ja tagasimaksete kohta leiate müüja andmetest.",
+  "tickets.order.sellerLeft": "Nende piletite müüja ei halda enam lehte {pageName}, seetõttu tema kontaktandmeid ei kuvata. Piletitega seotud küsimuste korral võtke ühendust ChoralLibiga ning lisage sündmuse nimi ja kuupäev.",
+  "tickets.order.sellerLeft.contact": "Võtke ühendust ChoralLibiga",
   "tickets.legal.public.serviceContact": "Kontaktpunktiks on ChoralLibi (platvormi haldaja) aadress ja telefoninumber. ChoralLib edastab sõnumid müüjale.",
   "tickets.legal.public.serviceContactLink": "Haldaja andmed",
   "tickets.legal.public.price": "Hind",

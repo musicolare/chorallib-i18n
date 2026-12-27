@@ -1651,6 +1651,8 @@
   "tickets.order.ticketStatus.refunded": "Reembolsada y ya no válida",
   "tickets.order.ticketStatus.canceled": "Cancelada y ya no válida",
   "tickets.order.sellerNote": "El vendedor de estas entradas es {pageName}. Para detalles, cambios, cancelaciones y reembolsos, consulta el aviso del vendedor.",
+  "tickets.order.sellerLeft": "El vendedor de estas entradas ya no gestiona la página de {pageName}, por lo que no se muestran sus datos de contacto. Si tienes preguntas sobre tus entradas, escribe a ChoralLib e indica el nombre y la fecha del evento.",
+  "tickets.order.sellerLeft.contact": "Contactar con ChoralLib",
   "tickets.legal.public.serviceContact": "Se usan como contacto la dirección y el teléfono de ChoralLib (operador de la plataforma). ChoralLib reenvía los mensajes al vendedor.",
   "tickets.legal.public.serviceContactLink": "Información del operador",
   "tickets.legal.public.price": "Precio de venta",

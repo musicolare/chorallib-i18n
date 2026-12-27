@@ -976,6 +976,7 @@
   "page.external.edit.members.transferError": "Die Eigentümerschaft konnte nicht übertragen werden. Bitte laden Sie die Seite neu und versuchen Sie es erneut.",
   "page.external.edit.members.pendingInvitations": "Ausstehende Einladungen",
   "page.external.edit.members.cancelInvitation": "Einladung zurückziehen",
+  "page.external.edit.members.cancelInvitationError": "Die Einladung konnte nicht zurückgezogen werden. Bitte laden Sie die Seite neu und versuchen Sie es erneut.",
   "page.external.edit.members.invitedBy": "Eingeladen von {name}",
   "page.external.edit.members.invitationDates": "Eingeladen am {invitedAt} (gültig bis {expiresAt})",
   "page.external.edit.coverImage": "Titelbild",

@@ -976,6 +976,7 @@
   "page.external.edit.members.transferError": "Tidak dapat mentransfer kepemilikan. Muat ulang halaman, lalu coba lagi.",
   "page.external.edit.members.pendingInvitations": "Undangan Menunggu",
   "page.external.edit.members.cancelInvitation": "Batalkan Undangan",
+  "page.external.edit.members.cancelInvitationError": "Tidak dapat membatalkan undangan. Muat ulang halaman, lalu coba lagi.",
   "page.external.edit.members.invitedBy": "Diundang oleh {name}",
   "page.external.edit.members.invitationDates": "Diundang pada {invitedAt} (berlaku hingga {expiresAt})",
   "page.external.edit.coverImage": "Gambar Sampul",

@@ -976,6 +976,7 @@
   "page.external.edit.members.transferError": "Не удалось передать владение. Обновите страницу и попробуйте ещё раз.",
   "page.external.edit.members.pendingInvitations": "Ожидающие приглашения",
   "page.external.edit.members.cancelInvitation": "Отменить приглашение",
+  "page.external.edit.members.cancelInvitationError": "Не удалось отменить приглашение. Обновите страницу и попробуйте ещё раз.",
   "page.external.edit.members.invitedBy": "Приглашён: {name}",
   "page.external.edit.members.invitationDates": "Приглашение отправлено {invitedAt} (действует до {expiresAt})",
   "page.external.edit.coverImage": "Обложка",

@@ -976,6 +976,7 @@
   "page.external.edit.members.transferError": "Tidak dapat memindahkan hak milik. Sila muat semula halaman dan cuba lagi.",
   "page.external.edit.members.pendingInvitations": "Jemputan Menunggu",
   "page.external.edit.members.cancelInvitation": "Batalkan Jemputan",
+  "page.external.edit.members.cancelInvitationError": "Tidak dapat membatalkan jemputan. Sila muat semula halaman dan cuba lagi.",
   "page.external.edit.members.invitedBy": "Dijemput oleh {name}",
   "page.external.edit.members.invitationDates": "Dijemput pada {invitedAt} (sah sehingga {expiresAt})",
   "page.external.edit.coverImage": "Imej Muka Depan",

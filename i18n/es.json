@@ -976,6 +976,7 @@
   "page.external.edit.members.transferError": "No se pudo transferir la propiedad. Vuelve a cargar la página e inténtalo de nuevo.",
   "page.external.edit.members.pendingInvitations": "Invitaciones pendientes",
   "page.external.edit.members.cancelInvitation": "Cancelar invitación",
+  "page.external.edit.members.cancelInvitationError": "No se pudo cancelar la invitación. Vuelve a cargar la página e inténtalo de nuevo.",
   "page.external.edit.members.invitedBy": "Invitado por {name}",
   "page.external.edit.members.invitationDates": "Invitación enviada el {invitedAt} (válida hasta el {expiresAt})",
   "page.external.edit.coverImage": "Imagen de portada",

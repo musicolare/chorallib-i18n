@@ -1652,6 +1652,8 @@
   "tickets.order.ticketStatus.refunded": "환불되어 사용할 수 없습니다",
   "tickets.order.ticketStatus.canceled": "취소되어 사용할 수 없습니다",
   "tickets.order.sellerNote": "이 티켓의 판매자는 {pageName}입니다. 공연 내용·변경·취소·환불에 관해서는 판매자의 표기를 확인해 주세요.",
+  "tickets.order.sellerLeft": "이 티켓의 판매자는 더 이상 {pageName} 페이지를 관리하지 않습니다. 그래서 판매자의 연락처를 공개하지 않습니다. 티켓에 관한 문의는 공연 이름과 공연 날짜를 적어 ChoralLib에 보내 주세요.",
+  "tickets.order.sellerLeft.contact": "ChoralLib에 문의하기",
   "tickets.legal.public.serviceContact": "ChoralLib(플랫폼 운영자)의 주소와 전화번호를 연락처로 사용합니다. 판매자에 대한 문의는 ChoralLib이 전달합니다.",
   "tickets.legal.public.serviceContactLink": "운영자 정보",
   "tickets.legal.public.price": "판매 가격",

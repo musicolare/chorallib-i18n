@@ -1652,6 +1652,8 @@
   "tickets.order.ticketStatus.refunded": "Кошти повернуто, квиток більше недійсний",
   "tickets.order.ticketStatus.canceled": "Скасовано, квиток більше недійсний",
   "tickets.order.sellerNote": "Продавець цих квитків — {pageName}. Подробиці, зміни, скасування та повернення коштів дивіться в повідомленні продавця.",
+  "tickets.order.sellerLeft": "Продавець цих квитків більше не керує сторінкою {pageName}, тому його контактні дані не показано. Із запитаннями про квитки звертайтеся до ChoralLib і вкажіть назву та дату заходу.",
+  "tickets.order.sellerLeft.contact": "Зв’язатися з ChoralLib",
   "tickets.legal.public.serviceContact": "Як контакт указано адресу й телефон ChoralLib (оператора платформи). ChoralLib передає повідомлення продавцю.",
   "tickets.legal.public.serviceContactLink": "Відомості про оператора",
   "tickets.legal.public.price": "Ціна",

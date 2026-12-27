@@ -1652,6 +1652,8 @@
   "tickets.order.ticketStatus.refunded": "Возвращён и больше недействителен",
   "tickets.order.ticketStatus.canceled": "Отменён и больше недействителен",
   "tickets.order.sellerNote": "Продавец этих билетов — {pageName}. Подробности, изменения, отмену и возврат смотрите в уведомлении продавца.",
+  "tickets.order.sellerLeft": "Продавец этих билетов больше не управляет страницей {pageName}, поэтому его контактные данные не показаны. По вопросам о билетах обращайтесь в ChoralLib и укажите название и дату мероприятия.",
+  "tickets.order.sellerLeft.contact": "Связаться с ChoralLib",
   "tickets.legal.public.serviceContact": "В качестве контактных данных указаны адрес и телефон ChoralLib (оператора платформы). ChoralLib передаёт сообщения продавцу.",
   "tickets.legal.public.serviceContactLink": "Сведения об операторе",
   "tickets.legal.public.price": "Цена",

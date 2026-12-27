@@ -1652,6 +1652,8 @@
   "tickets.order.ticketStatus.refunded": "Rimborsato e non più valido",
   "tickets.order.ticketStatus.canceled": "Annullato e non più valido",
   "tickets.order.sellerNote": "Il venditore di questi biglietti è {pageName}. Per dettagli, modifiche, annullamenti e rimborsi consulta l'informativa del venditore.",
+  "tickets.order.sellerLeft": "Il venditore di questi biglietti non gestisce più la pagina {pageName}, quindi i suoi contatti non sono visibili. Per domande sui tuoi biglietti, contatta ChoralLib indicando il nome e la data dell'evento.",
+  "tickets.order.sellerLeft.contact": "Contatta ChoralLib",
   "tickets.legal.public.serviceContact": "Come contatto sono indicati l'indirizzo e il numero di telefono di ChoralLib (gestore della piattaforma). ChoralLib inoltra i messaggi al venditore.",
   "tickets.legal.public.serviceContactLink": "Informazioni sul gestore",
   "tickets.legal.public.price": "Prezzo di vendita",

@@ -1652,6 +1652,8 @@
   "tickets.order.ticketStatus.refunded": "Telah dipulangkan wang dan tidak sah lagi",
   "tickets.order.ticketStatus.canceled": "Dibatalkan dan tidak sah lagi",
   "tickets.order.sellerNote": "Penjual tiket ini ialah {pageName}. Untuk butiran, perubahan, pembatalan dan bayaran balik, sila rujuk notis penjual.",
+  "tickets.order.sellerLeft": "Penjual tiket ini tidak lagi mengurus halaman {pageName}, jadi maklumat hubungannya tidak dipaparkan. Untuk pertanyaan tentang tiket anda, hubungi ChoralLib dengan menyatakan nama dan tarikh acara.",
+  "tickets.order.sellerLeft.contact": "Hubungi ChoralLib",
   "tickets.legal.public.serviceContact": "Alamat dan nombor telefon ChoralLib (pengendali platform) digunakan sebagai hubungan. ChoralLib menyampaikan mesej kepada penjual.",
   "tickets.legal.public.serviceContactLink": "Maklumat pengendali",
   "tickets.legal.public.price": "Harga jualan",

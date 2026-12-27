@@ -1652,6 +1652,8 @@
   "tickets.order.ticketStatus.refunded": "已退款，无法使用",
   "tickets.order.ticketStatus.canceled": "已取消，无法使用",
   "tickets.order.sellerNote": "这些门票的销售者是 {pageName}。关于演出内容、变更、取消和退款，请查看销售者的标示。",
+  "tickets.order.sellerLeft": "这些门票的销售者已不再管理 {pageName} 的页面，因此不公开其联系方式。如有关于门票的疑问，请注明演出名称和演出日期，联系 ChoralLib。",
+  "tickets.order.sellerLeft.contact": "联系 ChoralLib",
   "tickets.legal.public.serviceContact": "联系方式使用 ChoralLib（平台运营方）的地址和电话。ChoralLib 会向销售者转达来信。",
   "tickets.legal.public.serviceContactLink": "运营方信息",
   "tickets.legal.public.price": "销售价格",

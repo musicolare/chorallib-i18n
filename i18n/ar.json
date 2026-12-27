@@ -1652,6 +1652,8 @@
   "tickets.order.ticketStatus.refunded": "تم استرداد ثمنها ولم تعد صالحة",
   "tickets.order.ticketStatus.canceled": "تم إلغاؤها ولم تعد صالحة",
   "tickets.order.sellerNote": "بائع هذه التذاكر هو {pageName}. للاطلاع على التفاصيل والتغييرات والإلغاء والاسترداد، راجع إشعار البائع.",
+  "tickets.order.sellerLeft": "لم يعد بائع هذه التذاكر يدير صفحة {pageName}، لذلك لا تُعرض بيانات الاتصال به. للاستفسار عن تذاكرك، تواصل مع ChoralLib مع ذكر اسم الفعالية وتاريخها.",
+  "tickets.order.sellerLeft.contact": "التواصل مع ChoralLib",
   "tickets.legal.public.serviceContact": "يُستخدم عنوان ChoralLib (مشغّل المنصة) ورقم هاتفه كجهة اتصال. وتقوم ChoralLib بإيصال الرسائل إلى البائع.",
   "tickets.legal.public.serviceContactLink": "معلومات المشغّل",
   "tickets.legal.public.price": "سعر البيع",

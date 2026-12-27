@@ -976,6 +976,7 @@
   "page.external.edit.members.transferError": "Omandiõigust ei õnnestunud üle anda. Laadige leht uuesti ja proovige uuesti.",
   "page.external.edit.members.pendingInvitations": "Ootel kutsed",
   "page.external.edit.members.cancelInvitation": "Tühista kutse",
+  "page.external.edit.members.cancelInvitationError": "Kutset ei õnnestunud tühistada. Laadige leht uuesti ja proovige uuesti.",
   "page.external.edit.members.invitedBy": "Kutsus {name}",
   "page.external.edit.members.invitationDates": "Kutsutud {invitedAt} (kehtib kuni {expiresAt})",
   "page.external.edit.coverImage": "Kaanepilt",

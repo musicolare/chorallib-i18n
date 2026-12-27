@@ -976,6 +976,7 @@
   "page.external.edit.members.transferError": "无法转让所有权。请刷新页面后重试。",
   "page.external.edit.members.pendingInvitations": "待处理的邀请",
   "page.external.edit.members.cancelInvitation": "取消邀请",
+  "page.external.edit.members.cancelInvitationError": "无法取消邀请。请刷新页面后重试。",
   "page.external.edit.members.invitedBy": "由 {name} 邀请",
   "page.external.edit.members.invitationDates": "{invitedAt} 发出邀请（有效期至 {expiresAt}）",
   "page.external.edit.coverImage": "封面图片",

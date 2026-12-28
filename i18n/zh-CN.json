@@ -2246,6 +2246,7 @@
   "tickets.sources.builder.qrAlt": "短链接的二维码",
   "tickets.sources.builder.copyShort": "复制短链接",
   "tickets.sources.builder.downloadQr": "保存二维码（{format}）",
+  "tickets.sources.builder.downloadQrError": "无法将二维码保存为 PNG。请改为保存 SVG。",
   "tickets.sources.builder.eventLinkNote": "更改活动的自定义 ID，或官方页面上合唱团或人物的英文名称后，此链接可能无法打开。印在传单等印刷品上时，建议将链接目标设为购票页面，这样更改后也能继续使用。",
   "embed.unavailable": "此小部件无法显示。",
   "embed.viewOnChoralLib": "在 ChoralLib 上查看",

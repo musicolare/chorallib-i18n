@@ -2246,6 +2246,7 @@
   "tickets.sources.builder.qrAlt": "QR-код короткого посилання",
   "tickets.sources.builder.copyShort": "Скопіювати коротке посилання",
   "tickets.sources.builder.downloadQr": "Зберегти QR-код ({format})",
+  "tickets.sources.builder.downloadQrError": "Не вдалося зберегти QR-код у форматі PNG. Збережіть його у форматі SVG.",
   "tickets.sources.builder.eventLinkNote": "Це посилання може перестати працювати, якщо зміниться користувацький ID події або англійська назва хору чи ім’я особи на офіційній сторінці. Для флаєрів та інших друкованих матеріалів використовуйте посилання на сторінку покупки: воно працюватиме й після таких змін.",
   "embed.unavailable": "Цей віджет недоступний.",
   "embed.viewOnChoralLib": "Переглянути на ChoralLib",

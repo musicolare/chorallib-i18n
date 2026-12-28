@@ -2246,6 +2246,7 @@
   "tickets.sources.builder.qrAlt": "رمز QR للرابط القصير",
   "tickets.sources.builder.copyShort": "نسخ الرابط القصير",
   "tickets.sources.builder.downloadQr": "حفظ رمز QR ({format})",
+  "tickets.sources.builder.downloadQrError": "تعذر حفظ رمز QR بصيغة PNG. يرجى حفظه بصيغة SVG بدلاً من ذلك.",
   "tickets.sources.builder.eventLinkNote": "قد يتوقف هذا الرابط عن العمل إذا تغيّر المعرّف المخصص للفعالية أو الاسم الإنجليزي للجوقة أو الشخص في الصفحة الرسمية. للمنشورات والمواد المطبوعة الأخرى، اختر صفحة الشراء، إذ يستمر رابطها في العمل بعد هذه التغييرات.",
   "embed.unavailable": "هذه الأداة غير متاحة.",
   "embed.viewOnChoralLib": "العرض على ChoralLib",

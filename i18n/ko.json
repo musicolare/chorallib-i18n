@@ -2246,6 +2246,7 @@
   "tickets.sources.builder.qrAlt": "단축 링크의 QR 코드",
   "tickets.sources.builder.copyShort": "단축 링크 복사",
   "tickets.sources.builder.downloadQr": "QR 코드 저장({format})",
+  "tickets.sources.builder.downloadQrError": "QR 코드를 PNG로 저장하지 못했습니다. 대신 SVG로 저장해 주세요.",
   "tickets.sources.builder.eventLinkNote": "이벤트의 사용자 정의 ID나 공식 페이지의 합창단 또는 인물의 영어 이름을 변경하면 이 링크를 열 수 없게 될 수 있습니다. 전단지 등에 인쇄할 때는 링크 대상을 구매 화면으로 하면 변경한 후에도 계속 사용할 수 있습니다.",
   "embed.unavailable": "이 위젯은 표시할 수 없습니다.",
   "embed.viewOnChoralLib": "ChoralLib에서 보기",

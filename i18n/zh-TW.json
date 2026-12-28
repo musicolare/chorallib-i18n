@@ -2246,6 +2246,7 @@
   "tickets.sources.builder.qrAlt": "短連結的 QR 碼",
   "tickets.sources.builder.copyShort": "複製短連結",
   "tickets.sources.builder.downloadQr": "儲存 QR 碼（{format}）",
+  "tickets.sources.builder.downloadQrError": "無法將 QR 碼儲存為 PNG。請改為儲存 SVG。",
   "tickets.sources.builder.eventLinkNote": "變更活動的自訂 ID，或官方頁面上合唱團或人物的英文名稱後，此連結可能無法開啟。印在傳單等印刷品上時，建議將連結目標設為購票頁面，這樣變更後也能繼續使用。",
   "embed.unavailable": "此小工具無法顯示。",
   "embed.viewOnChoralLib": "在 ChoralLib 上檢視",

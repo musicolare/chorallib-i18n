@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "Sin cobro (eliminado)",
   "tickets.overview.noPayoutRecord": "Sin cobro",
   "tickets.overview.payoutDeducted": "Como tu saldo de Stripe estaba en negativo tras la cancelación o los reembolsos de un evento anterior, se descontaron {amount} de este pago.",
+  "tickets.overview.payoutHeld": "Se ha cambiado la cuenta bancaria en la que recibes tus pagos. Para proteger tus ventas, los pagos están en pausa hasta el {until}. Después, el pago se enviará automáticamente. Si no reconoces este cambio, escribe antes a {email}.",
   "tickets.overview.stepDone": "Hecho",
   "tickets.overview.toCancel": "¿Necesitas cancelar el concierto?",
   "tickets.overview.statement": "Liquidación del cobro",

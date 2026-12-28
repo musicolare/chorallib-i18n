@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "入金はありません（削除）",
   "tickets.overview.noPayoutRecord": "入金はありません",
   "tickets.overview.payoutDeducted": "前の公演の中止・払い戻しで Stripe の残高がマイナスだったため、{amount} を差し引いて入金しました。",
+  "tickets.overview.payoutHeld": "振込先の口座が変わりました。売上金を守るため、{until} まで入金を止めています。この日時を過ぎると、自動で入金します。口座を変えた覚えがないときは、それより前に {email} までご連絡ください。",
   "tickets.overview.stepDone": "済み",
   "tickets.overview.toCancel": "公演を中止する場合はこちら",
   "tickets.overview.statement": "支払精算書",

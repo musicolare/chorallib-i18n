@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "無匯款（已刪除）",
   "tickets.overview.noPayoutRecord": "無匯款",
   "tickets.overview.payoutDeducted": "由於先前演出的取消或退款導致您的 Stripe 餘額為負數，本次撥款已扣除 {amount}。",
+  "tickets.overview.payoutHeld": "由於收款銀行帳戶已變更，為保護您的銷售款，匯款將暫停至 {until}。此後會自動匯款。如果您不清楚這次變更，請在此之前聯絡 {email}。",
   "tickets.overview.stepDone": "已完成",
   "tickets.overview.toCancel": "如需取消演出，請點擊此處",
   "tickets.overview.statement": "付款結算單",

@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "Väljamakset ei tehta (kustutatud)",
   "tickets.overview.noPayoutRecord": "Väljamakset ei tehta",
   "tickets.overview.payoutDeducted": "Kuna teie Stripe'i saldo oli eelmise ürituse tühistamise või tagasimaksete järel miinuses, arvati sellest väljamaksest maha {amount}.",
+  "tickets.overview.payoutHeld": "Väljamaksete pangakontot muudeti. Teie müügitulu kaitsmiseks on väljamaksed peatatud kuni {until}. Pärast seda tehakse väljamakse automaatselt. Kui te ei tea sellest muudatusest midagi, kirjutage enne seda aadressile {email}.",
   "tickets.overview.stepDone": "Tehtud",
   "tickets.overview.toCancel": "Kas peate kontserdi tühistama?",
   "tickets.overview.statement": "Väljamakse aruanne",

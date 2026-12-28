@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "无汇款（已删除）",
   "tickets.overview.noPayoutRecord": "无汇款",
   "tickets.overview.payoutDeducted": "由于之前演出的取消或退款导致您的 Stripe 余额为负数，本次付款已扣除 {amount}。",
+  "tickets.overview.payoutHeld": "由于收款银行账户已更改，为保护您的销售款，汇款将暂停至 {until}。此后会自动汇款。如果您不清楚这次更改，请在此之前联系 {email}。",
   "tickets.overview.stepDone": "已完成",
   "tickets.overview.toCancel": "如需取消演出，请点击此处",
   "tickets.overview.statement": "付款结算单",

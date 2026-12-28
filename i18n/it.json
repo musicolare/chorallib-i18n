@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "Nessun accredito (eliminato)",
   "tickets.overview.noPayoutRecord": "Nessun accredito",
   "tickets.overview.payoutDeducted": "Poiché il tuo saldo Stripe era negativo dopo l'annullamento o i rimborsi di un evento precedente, sono stati detratti {amount} da questo versamento.",
+  "tickets.overview.payoutHeld": "Il conto bancario su cui ricevi gli accrediti è stato modificato. Per proteggere le tue vendite, gli accrediti sono sospesi fino al {until}. Dopo, l'accredito verrà effettuato automaticamente. Se non riconosci questa modifica, scrivi prima di allora a {email}.",
   "tickets.overview.stepDone": "Fatto",
   "tickets.overview.toCancel": "Devi annullare il concerto?",
   "tickets.overview.statement": "Rendiconto dell'accredito",

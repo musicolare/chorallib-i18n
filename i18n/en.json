@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "No payout (deleted)",
   "tickets.overview.noPayoutRecord": "No payout",
   "tickets.overview.payoutDeducted": "Because your Stripe balance was negative after a previous event's cancellation or refunds, {amount} was deducted from this payout.",
+  "tickets.overview.payoutHeld": "The bank account for your payouts was changed, so payouts are on hold until {until} to protect your sales. This payout will be sent automatically after that. If you don't recognize the change, contact {email} before then.",
   "tickets.overview.stepDone": "Done",
   "tickets.overview.toCancel": "Need to cancel the performance?",
   "tickets.overview.statement": "Payout statement",

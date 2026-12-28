@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "Aucun versement (supprimé)",
   "tickets.overview.noPayoutRecord": "Aucun versement",
   "tickets.overview.payoutDeducted": "Votre solde Stripe étant négatif après l'annulation ou les remboursements d'un événement précédent, {amount} ont été déduits de ce virement.",
+  "tickets.overview.payoutHeld": "Le compte bancaire qui reçoit vos versements a été modifié. Pour protéger vos ventes, les versements sont suspendus jusqu'au {until}. Le versement sera ensuite effectué automatiquement. Si vous n'êtes pas à l'origine de ce changement, écrivez avant cette date à {email}.",
   "tickets.overview.stepDone": "Terminé",
   "tickets.overview.toCancel": "Besoin d'annuler le concert ?",
   "tickets.overview.statement": "Relevé de versement",

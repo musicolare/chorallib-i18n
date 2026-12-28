@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "Выплаты нет (удалено)",
   "tickets.overview.noPayoutRecord": "Выплаты нет",
   "tickets.overview.payoutDeducted": "Поскольку после отмены или возвратов предыдущего мероприятия баланс Stripe был отрицательным, из этой выплаты вычтено {amount}.",
+  "tickets.overview.payoutHeld": "Банковский счёт для выплат был изменён. Чтобы защитить вашу выручку, выплаты приостановлены до {until}. После этого выплата будет отправлена автоматически. Если вы не знаете об этом изменении, напишите до этого срока на {email}.",
   "tickets.overview.stepDone": "Готово",
   "tickets.overview.toCancel": "Нужно отменить выступление?",
   "tickets.overview.statement": "Отчёт о выплате",

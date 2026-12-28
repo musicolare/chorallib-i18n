@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "Tidak ada transfer (dihapus)",
   "tickets.overview.noPayoutRecord": "Tidak ada transfer",
   "tickets.overview.payoutDeducted": "Karena saldo Stripe Anda negatif setelah pembatalan atau pengembalian dana acara sebelumnya, {amount} dipotong dari pencairan ini.",
+  "tickets.overview.payoutHeld": "Rekening bank untuk pencairan Anda telah diubah. Untuk melindungi hasil penjualan Anda, pencairan ditahan hingga {until}. Setelah itu, pencairan dilakukan secara otomatis. Jika Anda tidak mengenali perubahan ini, hubungi {email} sebelum waktu tersebut.",
   "tickets.overview.stepDone": "Selesai",
   "tickets.overview.toCancel": "Perlu membatalkan konser?",
   "tickets.overview.statement": "Laporan transfer",

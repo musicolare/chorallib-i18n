@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "لا يوجد تحويل (محذوفة)",
   "tickets.overview.noPayoutRecord": "لا يوجد تحويل",
   "tickets.overview.payoutDeducted": "نظرًا لأن رصيدك في Stripe كان سالبًا بعد إلغاء فعالية سابقة أو استرداد مبالغها، خُصم {amount} من هذا التحويل.",
+  "tickets.overview.payoutHeld": "تم تغيير الحساب المصرفي الذي تتلقى عليه تحويلاتك. لحماية مبيعاتك، التحويلات متوقفة مؤقتًا حتى {until}. بعد ذلك سيُرسل التحويل تلقائيًا. إذا لم تكن على علم بهذا التغيير، فتواصل معنا قبل ذلك عبر {email}.",
   "tickets.overview.stepDone": "تم",
   "tickets.overview.toCancel": "هل تحتاج إلى إلغاء العرض؟",
   "tickets.overview.statement": "كشف التحويل",

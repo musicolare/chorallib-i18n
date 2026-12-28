@@ -2245,7 +2245,7 @@
   "tickets.sources.builder.qrAlt": "Kode QR untuk tautan pendek",
   "tickets.sources.builder.copyShort": "Salin tautan pendek",
   "tickets.sources.builder.downloadQr": "Simpan kode QR ({format})",
-  "tickets.sources.builder.eventLinkNote": "Tautan ini tidak akan berfungsi lagi jika Anda mengubah ID kustom acara. Untuk brosur dan materi cetak lainnya, tautkan ke halaman pembelian, yang tetap berfungsi meskipun ID kustom berubah.",
+  "tickets.sources.builder.eventLinkNote": "Tautan ini mungkin tidak berfungsi lagi jika ID kustom acara atau nama bahasa Inggris paduan suara atau orang di halaman resmi berubah. Untuk brosur dan materi cetak lainnya, tautkan ke halaman pembelian, yang tetap berfungsi setelah perubahan tersebut.",
   "embed.unavailable": "Widget ini tidak tersedia.",
   "embed.viewOnChoralLib": "Lihat di ChoralLib",
   "embed.pagination": "Halaman",

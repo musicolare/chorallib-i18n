@@ -2245,7 +2245,7 @@
   "tickets.sources.builder.qrAlt": "Kod QR untuk pautan pendek",
   "tickets.sources.builder.copyShort": "Salin pautan pendek",
   "tickets.sources.builder.downloadQr": "Simpan kod QR ({format})",
-  "tickets.sources.builder.eventLinkNote": "Pautan ini tidak akan berfungsi lagi jika anda menukar ID tersuai acara. Untuk risalah dan bahan bercetak lain, pautkan ke halaman pembelian, yang kekal berfungsi walaupun ID tersuai berubah.",
+  "tickets.sources.builder.eventLinkNote": "Pautan ini mungkin tidak berfungsi lagi jika ID tersuai acara atau nama bahasa Inggeris koir atau individu pada halaman rasmi berubah. Untuk risalah dan bahan bercetak lain, pautkan ke halaman pembelian, yang kekal berfungsi selepas perubahan tersebut.",
   "embed.unavailable": "Widget ini tidak tersedia.",
   "embed.viewOnChoralLib": "Lihat di ChoralLib",
   "embed.pagination": "Halaman",

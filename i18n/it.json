@@ -2245,7 +2245,7 @@
   "tickets.sources.builder.qrAlt": "Codice QR del link breve",
   "tickets.sources.builder.copyShort": "Copia link breve",
   "tickets.sources.builder.downloadQr": "Salva codice QR ({format})",
-  "tickets.sources.builder.eventLinkNote": "Questo link smetterà di funzionare se modifichi l’ID personalizzato dell’evento. Per volantini e altri materiali stampati, usa la pagina di acquisto: il link continua a funzionare anche se l’ID cambia.",
+  "tickets.sources.builder.eventLinkNote": "Questo link potrebbe smettere di funzionare se cambia l’ID personalizzato dell’evento o il nome inglese del coro o della persona della pagina ufficiale. Per volantini e altri materiali stampati, usa la pagina di acquisto: il link continua a funzionare anche dopo queste modifiche.",
   "embed.unavailable": "Questo widget non è disponibile.",
   "embed.viewOnChoralLib": "Vedi su ChoralLib",
   "embed.pagination": "Pagine",

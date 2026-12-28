@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "Scan QR code",
   "tickets.staff.stopCamera": "Stop camera",
   "tickets.staff.cameraError": "The camera could not be used. Check the browser's camera permission, or check in from the search below.",
+  "tickets.staff.scannerNote": "You can also scan with a QR code scanner connected by USB or Bluetooth (one that works as a keyboard). Keep this page open in front and scan. The scanner's beep only means that it read a code, so always check the result on this screen.",
   "tickets.staff.search": "Search by name or ticket number",
   "tickets.staff.checkIn": "Check in",
   "tickets.staff.undo": "Undo",

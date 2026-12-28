@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "QR-Code scannen",
   "tickets.staff.stopCamera": "Kamera stoppen",
   "tickets.staff.cameraError": "Die Kamera konnte nicht verwendet werden. Prüfe die Kameraberechtigung im Browser oder checke über die Suche unten ein.",
+  "tickets.staff.scannerNote": "Du kannst auch mit einem QR-Code-Scanner scannen, der per USB oder Bluetooth verbunden ist (und als Tastatur arbeitet). Lass diese Seite dabei im Vordergrund geöffnet. Der Signalton des Scanners bedeutet nur, dass ein Code gelesen wurde. Prüfe das Ergebnis immer auf diesem Bildschirm.",
   "tickets.staff.search": "Nach Name oder Ticketnummer suchen",
   "tickets.staff.checkIn": "Einchecken",
   "tickets.staff.undo": "Rückgängig",

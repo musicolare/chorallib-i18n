@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "QR 코드 스캔",
   "tickets.staff.stopCamera": "카메라 끄기",
   "tickets.staff.cameraError": "카메라를 사용할 수 없습니다. 브라우저의 카메라 권한을 확인하거나 아래 검색으로 입장 처리를 해 주세요.",
+  "tickets.staff.scannerNote": "USB나 Bluetooth로 연결한 QR 코드 스캐너(키보드로 작동하는 제품)로도 스캔할 수 있습니다. 이 페이지를 맨 앞에 열어 둔 채로 스캔하세요. 스캐너의 소리는 코드를 읽었다는 뜻일 뿐이므로, 결과는 반드시 이 화면에서 확인하세요.",
   "tickets.staff.search": "이름·티켓 번호로 검색",
   "tickets.staff.checkIn": "입장",
   "tickets.staff.undo": "취소",

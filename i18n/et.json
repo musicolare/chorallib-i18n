@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "Skanni QR-kood",
   "tickets.staff.stopCamera": "Peata kaamera",
   "tickets.staff.cameraError": "Kaamerat ei saanud kasutada. Kontrollige brauseri kaameraluba või registreerige sissepääs allpool oleva otsingu kaudu.",
+  "tickets.staff.scannerNote": "Skannida saab ka USB või Bluetoothi kaudu ühendatud QR-koodi lugejaga (mis töötab klaviatuurina). Hoia see leht skannimise ajal esiplaanil avatuna. Lugeja piiks tähendab ainult seda, et kood loeti, seega kontrolli tulemust alati sellelt ekraanilt.",
   "tickets.staff.search": "Otsi nime või pileti numbri järgi",
   "tickets.staff.checkIn": "Kinnita sissepääs",
   "tickets.staff.undo": "Võta tagasi",

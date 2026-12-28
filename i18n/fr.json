@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "Scanner le code QR",
   "tickets.staff.stopCamera": "Arrêter la caméra",
   "tickets.staff.cameraError": "La caméra n'a pas pu être utilisée. Vérifiez l'autorisation de la caméra dans le navigateur ou validez l'entrée via la recherche ci-dessous.",
+  "tickets.staff.scannerNote": "Vous pouvez aussi scanner avec un lecteur de codes QR connecté en USB ou en Bluetooth (fonctionnant comme un clavier). Gardez cette page ouverte au premier plan pendant le scan. Le bip du lecteur indique seulement qu’un code a été lu : vérifiez toujours le résultat sur cet écran.",
   "tickets.staff.search": "Rechercher par nom ou numéro de billet",
   "tickets.staff.checkIn": "Valider",
   "tickets.staff.undo": "Annuler",

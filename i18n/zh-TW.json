@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "掃描 QR 碼",
   "tickets.staff.stopCamera": "關閉相機",
   "tickets.staff.cameraError": "無法使用相機。請檢查瀏覽器的相機權限，或透過下方搜尋辦理入場。",
+  "tickets.staff.scannerNote": "也可以使用透過 USB 或藍牙連接的 QR 碼掃描器（以鍵盤方式運作的機型）掃描。掃描時請讓此頁面保持在最前面。掃描器的提示音只表示已讀取到碼，請務必在此畫面上確認結果。",
   "tickets.staff.search": "依姓名或票號搜尋",
   "tickets.staff.checkIn": "入場",
   "tickets.staff.undo": "撤銷",

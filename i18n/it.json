@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "Scansiona codice QR",
   "tickets.staff.stopCamera": "Ferma la fotocamera",
   "tickets.staff.cameraError": "Impossibile usare la fotocamera. Controlla l'autorizzazione della fotocamera nel browser oppure registra l'ingresso dalla ricerca qui sotto.",
+  "tickets.staff.scannerNote": "Puoi scansionare anche con un lettore di codici QR collegato via USB o Bluetooth (che funzioni come tastiera). Tieni questa pagina aperta in primo piano durante la scansione. Il segnale acustico del lettore indica solo che ha letto un codice: controlla sempre il risultato su questa schermata.",
   "tickets.staff.search": "Cerca per nome o numero del biglietto",
   "tickets.staff.checkIn": "Registra ingresso",
   "tickets.staff.undo": "Annulla",

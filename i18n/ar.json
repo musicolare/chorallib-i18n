@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "مسح رمز QR",
   "tickets.staff.stopCamera": "إيقاف الكاميرا",
   "tickets.staff.cameraError": "تعذّر استخدام الكاميرا. تحقق من إذن الكاميرا في المتصفح، أو سجّل الدخول من البحث أدناه.",
+  "tickets.staff.scannerNote": "يمكنك أيضًا المسح بقارئ رموز QR متصل عبر USB أو Bluetooth (يعمل كلوحة مفاتيح). أبقِ هذه الصفحة مفتوحة في الواجهة أثناء المسح. صوت القارئ يعني فقط أنه قرأ رمزًا، لذا تحقّق دائمًا من النتيجة على هذه الشاشة.",
   "tickets.staff.search": "ابحث بالاسم أو رقم التذكرة",
   "tickets.staff.checkIn": "تسجيل الدخول",
   "tickets.staff.undo": "تراجع",

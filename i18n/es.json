@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "Escanear código QR",
   "tickets.staff.stopCamera": "Detener cámara",
   "tickets.staff.cameraError": "No se pudo usar la cámara. Comprueba el permiso de cámara del navegador o valida desde la búsqueda de abajo.",
+  "tickets.staff.scannerNote": "También puedes escanear con un lector de códigos QR conectado por USB o Bluetooth (que funcione como teclado). Mantén esta página abierta en primer plano al escanear. El pitido del lector solo indica que ha leído un código, así que comprueba siempre el resultado en esta pantalla.",
   "tickets.staff.search": "Buscar por nombre o número de entrada",
   "tickets.staff.checkIn": "Validar",
   "tickets.staff.undo": "Deshacer",

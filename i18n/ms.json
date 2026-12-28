@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "Imbas kod QR",
   "tickets.staff.stopCamera": "Henti kamera",
   "tickets.staff.cameraError": "Kamera tidak dapat digunakan. Semak kebenaran kamera pada pelayar, atau daftar masuk melalui carian di bawah.",
+  "tickets.staff.scannerNote": "Anda juga boleh mengimbas dengan pengimbas kod QR yang disambungkan melalui USB atau Bluetooth (yang berfungsi sebagai papan kekunci). Pastikan halaman ini terbuka di hadapan semasa mengimbas. Bunyi pengimbas hanya bermaksud kod telah dibaca, jadi sentiasa semak hasilnya pada skrin ini.",
   "tickets.staff.search": "Cari mengikut nama atau nombor tiket",
   "tickets.staff.checkIn": "Daftar masuk",
   "tickets.staff.undo": "Batalkan",

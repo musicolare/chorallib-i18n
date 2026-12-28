@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "Pindai kode QR",
   "tickets.staff.stopCamera": "Hentikan kamera",
   "tickets.staff.cameraError": "Kamera tidak dapat digunakan. Periksa izin kamera di browser, atau catat kehadiran melalui pencarian di bawah.",
+  "tickets.staff.scannerNote": "Anda juga bisa memindai dengan pemindai kode QR yang terhubung lewat USB atau Bluetooth (yang berfungsi sebagai keyboard). Biarkan halaman ini terbuka di depan saat memindai. Bunyi pemindai hanya berarti kode terbaca, jadi selalu periksa hasilnya di layar ini.",
   "tickets.staff.search": "Cari berdasarkan nama atau nomor tiket",
   "tickets.staff.checkIn": "Catat masuk",
   "tickets.staff.undo": "Batalkan",

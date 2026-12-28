@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "QR コードを読み取る",
   "tickets.staff.stopCamera": "カメラを止める",
   "tickets.staff.cameraError": "カメラを使えませんでした。ブラウザのカメラの許可を確認するか、下の検索から入場処理をしてください。",
+  "tickets.staff.scannerNote": "USB や Bluetooth でつないだ QR コードスキャナー（キーボードとして動くもの）でも読み取れます。このページを手前に開いたまま読み取ってください。スキャナーの音は、コードを読んだことだけを知らせます。入場できるかどうかは、必ずこの画面で確認してください。",
   "tickets.staff.search": "氏名・チケット番号で検索",
   "tickets.staff.checkIn": "入場",
   "tickets.staff.undo": "取り消す",

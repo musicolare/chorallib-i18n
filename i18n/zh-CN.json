@@ -1702,6 +1702,7 @@
   "tickets.staff.startCamera": "扫描 QR 码",
   "tickets.staff.stopCamera": "关闭摄像头",
   "tickets.staff.cameraError": "无法使用摄像头。请检查浏览器的摄像头权限，或通过下方搜索办理入场。",
+  "tickets.staff.scannerNote": "也可以使用通过 USB 或蓝牙连接的 QR 码扫描枪（以键盘方式工作的型号）扫描。扫描时请让此页面保持在最前面。扫描枪的提示音只表示已读取到码，请务必在此屏幕上确认结果。",
   "tickets.staff.search": "按姓名或票号搜索",
   "tickets.staff.checkIn": "入场",
   "tickets.staff.undo": "撤销",

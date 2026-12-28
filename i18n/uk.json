@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "Виплати немає (видалено)",
   "tickets.overview.noPayoutRecord": "Виплати немає",
   "tickets.overview.payoutDeducted": "Оскільки після скасування або повернень попереднього заходу баланс Stripe був від'ємним, із цієї виплати вираховано {amount}.",
+  "tickets.overview.payoutHeld": "Банківський рахунок для виплат було змінено. Щоб захистити вашу виручку, виплати призупинено до {until}. Після цього виплату буде надіслано автоматично. Якщо ви не знаєте про цю зміну, напишіть до цього часу на {email}.",
   "tickets.overview.stepDone": "Готово",
   "tickets.overview.toCancel": "Потрібно скасувати виступ?",
   "tickets.overview.statement": "Звіт про виплату",

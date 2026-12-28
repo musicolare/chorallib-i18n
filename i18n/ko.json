@@ -1912,6 +1912,7 @@
   "tickets.overview.noPayoutDeleted": "입금 없음(삭제)",
   "tickets.overview.noPayoutRecord": "입금 없음",
   "tickets.overview.payoutDeducted": "이전 공연의 중지·환불로 Stripe 잔액이 마이너스였기 때문에 {amount}을(를) 차감하고 지급했습니다.",
+  "tickets.overview.payoutHeld": "입금받을 계좌가 변경되어 매출금을 보호하기 위해 {until}까지 입금을 보류하고 있습니다. 그 이후에 자동으로 입금됩니다. 계좌를 변경한 기억이 없다면 그 전에 {email}(으)로 연락해 주세요.",
   "tickets.overview.stepDone": "완료",
   "tickets.overview.toCancel": "공연을 취소하려면 여기를 누르세요",
   "tickets.overview.statement": "지급 정산서",

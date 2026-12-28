@@ -2246,7 +2246,6 @@
   "tickets.sources.builder.qrAlt": "QR code du lien court",
   "tickets.sources.builder.copyShort": "Copier le lien court",
   "tickets.sources.builder.downloadQr": "Enregistrer le QR code ({format})",
-  "tickets.sources.builder.downloadQrError": "Impossible d’enregistrer le QR code en PNG. Veuillez l’enregistrer en SVG.",
   "tickets.sources.builder.eventLinkNote": "Ce lien risque de ne plus fonctionner si l’ID personnalisé de l’événement ou le nom anglais du chœur ou de la personne de la page officielle est modifié. Pour les flyers et autres imprimés, choisissez plutôt la page d’achat : son lien reste valable après ces modifications.",
   "embed.unavailable": "Ce widget n’est pas disponible.",
   "embed.viewOnChoralLib": "Voir sur ChoralLib",

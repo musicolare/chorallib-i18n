@@ -2246,7 +2246,6 @@
   "tickets.sources.builder.qrAlt": "QR-код короткой ссылки",
   "tickets.sources.builder.copyShort": "Скопировать короткую ссылку",
   "tickets.sources.builder.downloadQr": "Сохранить QR-код ({format})",
-  "tickets.sources.builder.downloadQrError": "Не удалось сохранить QR-код в формате PNG. Сохраните его в формате SVG.",
   "tickets.sources.builder.eventLinkNote": "Эта ссылка может перестать работать, если изменится пользовательский ID мероприятия или английское название хора либо имя человека на официальной странице. Для флаеров и других печатных материалов используйте ссылку на страницу покупки: она продолжит работать и после таких изменений.",
   "embed.unavailable": "Этот виджет недоступен.",
   "embed.viewOnChoralLib": "Смотреть на ChoralLib",

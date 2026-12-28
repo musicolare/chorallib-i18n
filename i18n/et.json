@@ -2246,7 +2246,6 @@
   "tickets.sources.builder.qrAlt": "Lühilingi QR-kood",
   "tickets.sources.builder.copyShort": "Kopeeri lühilink",
   "tickets.sources.builder.downloadQr": "Salvesta QR-kood ({format})",
-  "tickets.sources.builder.downloadQrError": "QR-koodi ei õnnestunud PNG-na salvestada. Salvestage see selle asemel SVG-na.",
   "tickets.sources.builder.eventLinkNote": "See link võib lakata töötamast, kui muutub ürituse kohandatud ID või ametliku lehe koori või isiku ingliskeelne nimi. Flaieritel ja muudel trükistel kasutage ostulehe linki, mis töötab ka pärast selliseid muudatusi.",
   "embed.unavailable": "See vidin ei ole saadaval.",
   "embed.viewOnChoralLib": "Vaata ChoralLibis",

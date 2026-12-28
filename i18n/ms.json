@@ -2246,7 +2246,6 @@
   "tickets.sources.builder.qrAlt": "Kod QR untuk pautan pendek",
   "tickets.sources.builder.copyShort": "Salin pautan pendek",
   "tickets.sources.builder.downloadQr": "Simpan kod QR ({format})",
-  "tickets.sources.builder.downloadQrError": "Kod QR tidak dapat disimpan sebagai PNG. Sila simpan sebagai SVG.",
   "tickets.sources.builder.eventLinkNote": "Pautan ini mungkin tidak berfungsi lagi jika ID tersuai acara atau nama bahasa Inggeris koir atau individu pada halaman rasmi berubah. Untuk risalah dan bahan bercetak lain, pautkan ke halaman pembelian, yang kekal berfungsi selepas perubahan tersebut.",
   "embed.unavailable": "Widget ini tidak tersedia.",
   "embed.viewOnChoralLib": "Lihat di ChoralLib",

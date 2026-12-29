@@ -1726,7 +1726,7 @@
   "tickets.staff.helpScannerTitle": "外接扫描枪",
   "tickets.staff.helpOfflineTitle": "没有网络时",
   "tickets.staff.offlineNote": "可以继续扫描。入场记录会在联网后发送。离线期间，无法得知同一张票是否已在其他设备上被扫描。",
-  "tickets.staff.offlineReopenNote": "如果此设备曾打开过此页面，离线时也可以重新打开。",
+  "tickets.staff.offlineReopenNote": "在此设备上联网打开此页面后的 {hours} 小时内，离线时也可以重新打开。",
   "tickets.staff.helpFallbackTitle": "因 ChoralLib 故障无法打开此页面时",
   "tickets.staff.offlineHint": "没有网络也可以继续扫描。离线期间，无法得知同一张票是否已在其他设备上被扫描。",
   "tickets.staffLinks.title": "入场检票的工作人员链接",

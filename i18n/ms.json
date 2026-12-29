@@ -1726,7 +1726,7 @@
   "tickets.staff.helpScannerTitle": "Pengimbas luaran",
   "tickets.staff.helpOfflineTitle": "Tanpa sambungan",
   "tickets.staff.offlineNote": "Anda boleh terus mengimbas. Rekod masuk dihantar apabila anda kembali dalam talian. Semasa luar talian, anda tidak dapat tahu sama ada tiket yang sama telah diimbas pada peranti lain.",
-  "tickets.staff.offlineReopenNote": "Jika halaman ini pernah dibuka pada peranti ini, anda boleh membukanya semula tanpa sambungan.",
+  "tickets.staff.offlineReopenNote": "Selepas membuka halaman ini semasa ada sambungan, anda boleh membukanya semula tanpa sambungan pada peranti ini selama {hours} jam.",
   "tickets.staff.helpFallbackTitle": "Jika halaman ini tidak dapat dibuka kerana gangguan ChoralLib",
   "tickets.staff.offlineHint": "Anda boleh terus mengimbas tanpa sambungan. Semasa luar talian, anda tidak dapat tahu sama ada tiket yang sama telah diimbas pada peranti lain.",
   "tickets.staffLinks.title": "Pautan staf untuk semakan masuk",

@@ -1726,7 +1726,7 @@
   "tickets.staff.helpScannerTitle": "Väline lugeja",
   "tickets.staff.helpOfflineTitle": "Ilma ühenduseta",
   "tickets.staff.offlineNote": "Saad skannimist jätkata. Sisenemised saadetakse, kui oled taas võrgus. Võrguühenduseta ei näe sa, kas sama piletit skanniti mõnes teises seadmes.",
-  "tickets.staff.offlineReopenNote": "Kui oled selle lehe selles seadmes korra avanud, saad selle uuesti avada ka ilma võrguühenduseta.",
+  "tickets.staff.offlineReopenNote": "Pärast selle lehe avamist võrguühendusega saad selle samas seadmes {hours} tunni jooksul uuesti avada ka ilma võrguühenduseta.",
   "tickets.staff.helpFallbackTitle": "Kui see leht ei avane ChoralLibi rikke tõttu",
   "tickets.staff.offlineHint": "Saad skannida ka ilma ühenduseta. Võrguühenduseta ei näe sa, kas sama piletit skanniti mõnes teises seadmes.",
   "tickets.staffLinks.title": "Töötajate lingid sissepääsu kontrolliks",

@@ -1726,7 +1726,7 @@
   "tickets.staff.helpScannerTitle": "外接掃描器",
   "tickets.staff.helpOfflineTitle": "沒有網路時",
   "tickets.staff.offlineNote": "可以繼續掃描。入場紀錄會在連線後傳送。離線期間，無法得知同一張票是否已在其他裝置上被掃描。",
-  "tickets.staff.offlineReopenNote": "如果此裝置曾開啟過此頁面，離線時也可以重新開啟。",
+  "tickets.staff.offlineReopenNote": "在此裝置上連線開啟此頁面後的 {hours} 小時內，離線時也可以重新開啟。",
   "tickets.staff.helpFallbackTitle": "因 ChoralLib 故障無法開啟此頁面時",
   "tickets.staff.offlineHint": "沒有網路也可以繼續掃描。離線期間，無法得知同一張票是否已在其他裝置上被掃描。",
   "tickets.staffLinks.title": "入場驗票的工作人員連結",

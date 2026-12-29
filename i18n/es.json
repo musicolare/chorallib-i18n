@@ -1726,7 +1726,7 @@
   "tickets.staff.helpScannerTitle": "Lector externo",
   "tickets.staff.helpOfflineTitle": "Sin conexión",
   "tickets.staff.offlineNote": "Puedes seguir escaneando. Los registros de entrada se envían cuando vuelves a estar en línea. Sin conexión, no puedes saber si la misma entrada se escaneó en otro dispositivo.",
-  "tickets.staff.offlineReopenNote": "Si ya abriste esta página en este dispositivo, puedes volver a abrirla sin conexión.",
+  "tickets.staff.offlineReopenNote": "Después de abrir esta página con conexión, puedes volver a abrirla sin conexión en este dispositivo durante {hours} horas.",
   "tickets.staff.helpFallbackTitle": "Si esta página no se abre por una caída de ChoralLib",
   "tickets.staff.offlineHint": "Puedes seguir escaneando sin conexión. Sin conexión, no puedes saber si la misma entrada se escaneó en otro dispositivo.",
   "tickets.staffLinks.title": "Enlaces para el personal del control de acceso",

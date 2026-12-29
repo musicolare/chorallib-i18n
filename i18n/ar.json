@@ -1726,7 +1726,7 @@
   "tickets.staff.helpScannerTitle": "القارئ الخارجي",
   "tickets.staff.helpOfflineTitle": "عند عدم وجود اتصال",
   "tickets.staff.offlineNote": "يمكنك مواصلة المسح. تُرسل سجلات الدخول عند عودة الاتصال. أثناء عدم الاتصال، لا يمكنك معرفة ما إذا كانت التذكرة نفسها قد مُسحت على جهاز آخر.",
-  "tickets.staff.offlineReopenNote": "إذا سبق فتح هذه الصفحة على هذا الجهاز، فيمكنك إعادة فتحها دون اتصال.",
+  "tickets.staff.offlineReopenNote": "بعد فتح هذه الصفحة مع وجود اتصال، يمكنك إعادة فتحها على هذا الجهاز دون اتصال لمدة {hours, plural, one {ساعة واحدة} two {ساعتين} few {# ساعات} many {# ساعة} other {# ساعة}}.",
   "tickets.staff.helpFallbackTitle": "إذا لم تُفتح هذه الصفحة بسبب عطل في ChoralLib",
   "tickets.staff.offlineHint": "يمكنك مواصلة المسح دون اتصال. أثناء عدم الاتصال، لا يمكنك معرفة ما إذا كانت التذكرة نفسها قد مُسحت على جهاز آخر.",
   "tickets.staffLinks.title": "روابط الموظفين للتحقق من الدخول",

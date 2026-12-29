@@ -1726,7 +1726,7 @@
   "tickets.staff.helpScannerTitle": "External scanner",
   "tickets.staff.helpOfflineTitle": "Without a connection",
   "tickets.staff.offlineNote": "You can keep scanning. Check-ins are sent once you are online. While offline, you cannot tell if the same ticket was scanned on another device.",
-  "tickets.staff.offlineReopenNote": "If you have opened this page on this device before, you can reopen it without a connection.",
+  "tickets.staff.offlineReopenNote": "You can reopen this page without a connection for {hours} hours after opening it online on this device.",
   "tickets.staff.helpFallbackTitle": "If this page does not open because of a ChoralLib outage",
   "tickets.staff.offlineHint": "You can keep scanning without a connection. While offline, you cannot tell if the same ticket was scanned on another device.",
   "tickets.staffLinks.title": "Staff links for entry check",

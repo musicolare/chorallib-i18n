@@ -1726,7 +1726,7 @@
   "tickets.staff.helpScannerTitle": "外付けのスキャナー",
   "tickets.staff.helpOfflineTitle": "電波がないとき",
   "tickets.staff.offlineNote": "そのまま読み取れます。入場の記録は、つながったときに送ります。電波がない間は、ほかの端末で同じチケットが読み取られても分かりません。",
-  "tickets.staff.offlineReopenNote": "この端末で一度開いていれば、電波がなくてもこの画面を開き直せます。",
+  "tickets.staff.offlineReopenNote": "電波があるときにこの端末で開いてから {hours} 時間以内なら、電波がなくてもこの画面を開き直せます。",
   "tickets.staff.helpFallbackTitle": "ChoralLib の障害でこの画面を開けないとき",
   "tickets.staff.offlineHint": "電波がなくても、そのまま読み取れます。電波がない間は、ほかの端末で同じチケットが読み取られても分かりません。",
   "tickets.staffLinks.title": "入場確認のスタッフ用リンク",

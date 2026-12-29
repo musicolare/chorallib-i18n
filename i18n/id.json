@@ -1726,7 +1726,7 @@
   "tickets.staff.helpScannerTitle": "Pemindai eksternal",
   "tickets.staff.helpOfflineTitle": "Tanpa koneksi",
   "tickets.staff.offlineNote": "Anda tetap bisa memindai. Data masuk dikirim saat Anda kembali online. Saat offline, Anda tidak bisa tahu apakah tiket yang sama sudah dipindai di perangkat lain.",
-  "tickets.staff.offlineReopenNote": "Jika halaman ini pernah dibuka di perangkat ini, Anda bisa membukanya lagi tanpa koneksi.",
+  "tickets.staff.offlineReopenNote": "Setelah membuka halaman ini saat ada koneksi, Anda bisa membukanya lagi tanpa koneksi di perangkat ini selama {hours} jam.",
   "tickets.staff.helpFallbackTitle": "Jika halaman ini tidak bisa dibuka karena gangguan ChoralLib",
   "tickets.staff.offlineHint": "Anda tetap bisa memindai tanpa koneksi. Saat offline, Anda tidak bisa tahu apakah tiket yang sama sudah dipindai di perangkat lain.",
   "tickets.staffLinks.title": "Tautan staf untuk cek masuk",

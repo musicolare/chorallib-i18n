@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "سي صغير",
   "search.selectMusicalKey": "اختر السلالم",
   "search.includeRelatedKeys": "تضمين السلالم القريبة",
-  "search.includeRelatedKeys.description": "يشمل أيضًا سلم الدرجة الخامسة وسلم الدرجة الرابعة والسلم النسبي والسلم الموازي على الدرجة نفسها.",
+  "search.includeRelatedKeys.description": "يشمل أيضًا سلم الدرجة الخامسة وسلم الدرجة الرابعة والسلم الموازي على الدرجة نفسها.",
   "score.detail.edit.form.error.publisher": "فشل تحميل الناشرين",
   "score.detail.edit.sheets-info": "النوتات الموسيقية",
   "score.detail.edit.texts-info": "النصوص",

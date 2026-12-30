@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "Си минор",
   "search.selectMusicalKey": "Выберите тональности",
   "search.includeRelatedKeys": "Включить родственные тональности",
-  "search.includeRelatedKeys.description": "Также находит произведения в тональностях доминанты и субдоминанты, в параллельной и одноимённой тональностях.",
+  "search.includeRelatedKeys.description": "Также находит произведения в тональностях доминанты и субдоминанты и в одноимённой тональности.",
   "score.detail.edit.form.error.publisher": "Не удалось загрузить издательства",
   "score.detail.edit.sheets-info": "Ноты",
   "score.detail.edit.texts-info": "Тексты",

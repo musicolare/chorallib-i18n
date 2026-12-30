@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "Si minore",
   "search.selectMusicalKey": "Seleziona tonalità",
   "search.includeRelatedKeys": "Includi le tonalità vicine",
-  "search.includeRelatedKeys.description": "Trova anche i brani nelle tonalità della dominante, della sottodominante, relativa e omonima.",
+  "search.includeRelatedKeys.description": "Trova anche i brani nelle tonalità della dominante e della sottodominante e in quella omonima.",
   "score.detail.edit.form.error.publisher": "Impossibile caricare gli editori",
   "score.detail.edit.sheets-info": "Spartiti",
   "score.detail.edit.texts-info": "Testi",

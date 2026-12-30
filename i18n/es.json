@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "Si menor",
   "search.selectMusicalKey": "Seleccionar tonalidades",
   "search.includeRelatedKeys": "Incluir tonalidades vecinas",
-  "search.includeRelatedKeys.description": "También busca obras en las tonalidades de la dominante, la subdominante, la relativa y la homónima.",
+  "search.includeRelatedKeys.description": "También busca obras en las tonalidades de la dominante, la subdominante y la homónima.",
   "score.detail.edit.form.error.publisher": "No se pudieron cargar las editoriales",
   "score.detail.edit.sheets-info": "Partituras",
   "score.detail.edit.texts-info": "Textos",

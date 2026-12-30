@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "h-Moll",
   "search.selectMusicalKey": "Tonarten auswählen",
   "search.includeRelatedKeys": "Verwandte Tonarten einschließen",
-  "search.includeRelatedKeys.description": "Findet auch Werke in der Dominant-, Subdominant-, Parallel- und Varianttonart.",
+  "search.includeRelatedKeys.description": "Findet auch Werke in der Dominant-, Subdominant- und Varianttonart.",
   "score.detail.edit.form.error.publisher": "Verlage konnten nicht geladen werden",
   "score.detail.edit.sheets-info": "Notenblätter",
   "score.detail.edit.texts-info": "Texte",

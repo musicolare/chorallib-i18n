@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "Si mineur",
   "search.selectMusicalKey": "Sélectionner des tonalités",
   "search.includeRelatedKeys": "Inclure les tons voisins",
-  "search.includeRelatedKeys.description": "Trouve aussi les œuvres dans les tons de la dominante, de la sous-dominante, du relatif et de l'homonyme.",
+  "search.includeRelatedKeys.description": "Trouve aussi les œuvres dans les tons de la dominante, de la sous-dominante et de l'homonyme.",
   "score.detail.edit.form.error.publisher": "Impossible de charger les éditeurs",
   "score.detail.edit.sheets-info": "Partitions",
   "score.detail.edit.texts-info": "Textes",

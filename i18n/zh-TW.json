@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "B小調",
   "search.selectMusicalKey": "選擇調性",
   "search.includeRelatedKeys": "包含近系調",
-  "search.includeRelatedKeys.description": "同時尋找所選調的屬調、下屬調、關係調和同主音調的作品。",
+  "search.includeRelatedKeys.description": "同時尋找所選調的屬調、下屬調和同主音調的作品。",
   "score.detail.edit.form.error.publisher": "載入出版社失敗",
   "score.detail.edit.sheets-info": "樂譜資料",
   "score.detail.edit.texts-info": "文本",

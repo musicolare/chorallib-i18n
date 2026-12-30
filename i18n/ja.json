@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "ロ短調",
   "search.selectMusicalKey": "調性を選択",
   "search.includeRelatedKeys": "近親調を含める",
-  "search.includeRelatedKeys.description": "選んだ調の属調・下属調・平行調・同主調の楽曲も探します。",
+  "search.includeRelatedKeys.description": "選んだ調の属調・下属調・同主調の楽曲も探します。",
   "score.detail.edit.form.error.publisher": "出版社の読み込みに失敗しました",
   "score.detail.edit.sheets-info": "楽譜データ",
   "score.detail.edit.texts-info": "テキスト",

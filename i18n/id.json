@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "B minor",
   "search.selectMusicalKey": "Pilih nada dasar",
   "search.includeRelatedKeys": "Sertakan nada dasar yang berkerabat",
-  "search.includeRelatedKeys.description": "Juga menemukan karya dalam nada dasar dominan, subdominan, relatif, dan paralel.",
+  "search.includeRelatedKeys.description": "Juga menemukan karya dalam nada dasar dominan, subdominan, dan paralel.",
   "score.detail.edit.form.error.publisher": "Gagal memuat penerbit",
   "score.detail.edit.sheets-info": "Partitur",
   "score.detail.edit.texts-info": "Teks",

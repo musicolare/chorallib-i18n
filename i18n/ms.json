@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "B minor",
   "search.selectMusicalKey": "Pilih kunci nada",
   "search.includeRelatedKeys": "Sertakan kunci nada berkaitan",
-  "search.includeRelatedKeys.description": "Turut mencari karya dalam kunci nada dominan, subdominan, relatif dan selari.",
+  "search.includeRelatedKeys.description": "Turut mencari karya dalam kunci nada dominan, subdominan dan selari.",
   "score.detail.edit.form.error.publisher": "Gagal memuatkan penerbit",
   "score.detail.edit.sheets-info": "Skor Muzik",
   "score.detail.edit.texts-info": "Teks",

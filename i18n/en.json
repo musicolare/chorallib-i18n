@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "B minor",
   "search.selectMusicalKey": "Select keys",
   "search.includeRelatedKeys": "Include related keys",
-  "search.includeRelatedKeys.description": "Also finds works in the dominant, subdominant, relative, and parallel keys.",
+  "search.includeRelatedKeys.description": "Also finds works in the dominant, subdominant, and parallel keys.",
   "score.detail.edit.form.error.publisher": "Failed to load publishers",
   "score.detail.edit.sheets-info": "Score Sheets",
   "score.detail.edit.texts-info": "Texts",

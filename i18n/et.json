@@ -384,7 +384,7 @@
   "musicalKey.b-minor": "h-moll",
   "search.selectMusicalKey": "Valige helistikud",
   "search.includeRelatedKeys": "Kaasa lähedased helistikud",
-  "search.includeRelatedKeys.description": "Leiab ka teosed dominant-, subdominant-, paralleel- ja samanimelises helistikus.",
+  "search.includeRelatedKeys.description": "Leiab ka teosed dominant-, subdominant- ja samanimelises helistikus.",
   "score.detail.edit.form.error.publisher": "Kirjastuste laadimine ebaõnnestus",
   "score.detail.edit.sheets-info": "Noodilehed",
   "score.detail.edit.texts-info": "Tekstid",

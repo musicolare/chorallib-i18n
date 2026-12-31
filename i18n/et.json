@@ -41,6 +41,7 @@
   "common.clear": "Tühjenda",
   "common.help": "Abi",
   "common.remove": "Eemalda",
+  "common.delete.usedByScores": "Ei kustutatud, sest seda kasutatakse partituurides ({count}).",
   "common.edit": "Muuda",
   "common.share": "Jaga",
   "common.showPassword": "Näita parooli",

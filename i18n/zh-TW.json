@@ -41,6 +41,7 @@
   "common.clear": "清除",
   "common.help": "說明",
   "common.remove": "刪除",
+  "common.delete.usedByScores": "有 {count} 首樂譜正在使用此項目，因此未能刪除。",
   "common.edit": "編輯",
   "common.share": "分享",
   "common.showPassword": "顯示密碼",

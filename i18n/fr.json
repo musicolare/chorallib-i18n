@@ -41,6 +41,7 @@
   "common.clear": "Effacer",
   "common.help": "Aide",
   "common.remove": "Supprimer",
+  "common.delete.usedByScores": "Suppression impossible : cet élément est utilisé dans {count, plural, one {# partition} other {# partitions}}.",
   "common.edit": "Modifier",
   "common.share": "Partager",
   "common.showPassword": "Afficher le mot de passe",

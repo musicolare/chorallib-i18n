@@ -41,6 +41,7 @@
   "common.clear": "Löschen",
   "common.help": "Hilfe",
   "common.remove": "Entfernen",
+  "common.delete.usedByScores": "Nicht gelöscht, da dies in {count, plural, one {# Werk} other {# Werken}} verwendet wird.",
   "common.edit": "Bearbeiten",
   "common.share": "Teilen",
   "common.showPassword": "Passwort anzeigen",

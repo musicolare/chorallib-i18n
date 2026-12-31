@@ -41,6 +41,7 @@
   "common.clear": "Очистити",
   "common.help": "Довідка",
   "common.remove": "Видалити",
+  "common.delete.usedByScores": "Не видалено: використовується в {count, plural, one {# творі} few {# творах} many {# творах} other {# твору}}.",
   "common.edit": "Редагувати",
   "common.share": "Поділитися",
   "common.showPassword": "Показати пароль",

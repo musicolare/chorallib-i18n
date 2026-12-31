@@ -41,6 +41,7 @@
   "common.clear": "Hapus",
   "common.help": "Bantuan",
   "common.remove": "Hapus",
+  "common.delete.usedByScores": "Tidak dihapus karena digunakan dalam {count} skor.",
   "common.edit": "Edit",
   "common.share": "Bagikan",
   "common.showPassword": "Tampilkan kata sandi",

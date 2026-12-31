@@ -41,6 +41,7 @@
   "common.clear": "مسح",
   "common.help": "مساعدة",
   "common.remove": "إزالة",
+  "common.delete.usedByScores": "تعذّر الحذف لوجود أعمال مرتبطة ({count}).",
   "common.edit": "تعديل",
   "common.share": "مشاركة",
   "common.showPassword": "إظهار كلمة المرور",

@@ -41,6 +41,7 @@
   "common.clear": "Очистить",
   "common.help": "Помощь",
   "common.remove": "Удалить",
+  "common.delete.usedByScores": "Не удалено: используется в {count, plural, one {# произведении} few {# произведениях} many {# произведениях} other {# произведения}}.",
   "common.edit": "Редактировать",
   "common.share": "Поделиться",
   "common.showPassword": "Показать пароль",

@@ -41,6 +41,7 @@
   "common.clear": "지우기",
   "common.help": "도움말",
   "common.remove": "삭제",
+  "common.delete.usedByScores": "{count}개의 악보에서 사용 중이므로 삭제하지 못했습니다.",
   "common.edit": "편집",
   "common.share": "공유",
   "common.showPassword": "비밀번호 표시",

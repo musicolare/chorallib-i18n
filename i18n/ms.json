@@ -41,6 +41,7 @@
   "common.clear": "Kosongkan",
   "common.help": "Bantuan",
   "common.remove": "Buang",
+  "common.delete.usedByScores": "Tidak dipadam kerana digunakan dalam {count} skor.",
   "common.edit": "Sunting",
   "common.share": "Kongsi",
   "common.showPassword": "Tunjukkan kata laluan",

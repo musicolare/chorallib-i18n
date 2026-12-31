@@ -41,6 +41,7 @@
   "common.clear": "クリア",
   "common.help": "ヘルプ",
   "common.remove": "削除",
+  "common.delete.usedByScores": "{count} 件の楽曲で使われているため、削除できませんでした。",
   "common.edit": "編集",
   "common.share": "シェア",
   "common.showPassword": "パスワードを表示",

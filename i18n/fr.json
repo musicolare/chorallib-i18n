@@ -348,7 +348,7 @@
   "vocalRange.unusual": "Cette note est très éloignée de l'ambitus habituel ({part}). Vérifiez qu'il n'y a pas d'erreur d'octave.",
   "vocalRange.keyboardHint": "Faites glisser sur la portée, ou utilisez ↑↓ pour un degré et Maj+↑↓ pour une octave.",
   "musicalKey.title": "Tonalité",
-  "musicalKey.description": "Choisissez la tonalité principale. Si l'œuvre change de tonalité, choisissez celle par laquelle on la désigne habituellement. Laissez vide pour les œuvres modales ou atonales.",
+  "musicalKey.description": "Choisissez la tonalité principale. Si l'œuvre change de tonalité, choisissez celle sous laquelle elle est la plus connue ou celle dans laquelle le chant commence. Laissez vide pour les œuvres modales ou atonales.",
   "musicalKey.add": "Ajouter une tonalité",
   "musicalKey.remove": "Supprimer la tonalité",
   "musicalKey.addSharp": "Ajouter un dièse",

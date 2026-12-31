@@ -348,7 +348,7 @@
   "vocalRange.unusual": "{part}の標準的な音域から大きく外れています。オクターブ違いではないか確かめてください。",
   "vocalRange.keyboardHint": "五線の上をドラッグするか、↑↓ キーで1音、Shift+↑↓ で1オクターブ動かせます。",
   "musicalKey.title": "調性",
-  "musicalKey.description": "主な調を選んでください。途中で転調する場合は、その作品の調としてふだん呼ばれているものを選びます。旋法や無調の作品は未設定のままにしてください。",
+  "musicalKey.description": "主な調を選んでください。途中で転調する場合は、その作品の調としてよく知られているものか、歌い出しの調を選びます。旋法や無調の作品は未設定のままにしてください。",
   "musicalKey.add": "調性を追加",
   "musicalKey.remove": "調性を削除",
   "musicalKey.addSharp": "シャープを増やす",

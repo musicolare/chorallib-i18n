@@ -348,7 +348,7 @@
   "vocalRange.unusual": "See jääb hääleliigi {part} tavapärasest ulatusest kaugele välja. Kontrollige, et noot poleks oktavi võrra nihkes.",
   "vocalRange.keyboardHint": "Lohistage noodijoonestikul või kasutage astme võrra liikumiseks klahve ↑↓ ja oktavi võrra liikumiseks Shift+↑↓.",
   "musicalKey.title": "Helistik",
-  "musicalKey.description": "Valige põhihelistik. Kui helistik teose jooksul muutub, valige see, mille järgi teost tavaliselt tuntakse. Modaalsete või atonaalsete teoste puhul jätke määramata.",
+  "musicalKey.description": "Valige põhihelistik. Kui helistik teose jooksul muutub, valige see, mille järgi teost kõige paremini tuntakse, või see, milles laulmine algab. Modaalsete või atonaalsete teoste puhul jätke määramata.",
   "musicalKey.add": "Lisa helistik",
   "musicalKey.remove": "Eemalda helistik",
   "musicalKey.addSharp": "Lisa diees",

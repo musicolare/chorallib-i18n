@@ -348,7 +348,7 @@
   "vocalRange.unusual": "È molto al di fuori dell'estensione abituale ({part}). Controlla che non ci sia un errore d'ottava.",
   "vocalRange.keyboardHint": "Trascina sul pentagramma, oppure usa ↑↓ per un grado e Maiusc+↑↓ per un'ottava.",
   "musicalKey.title": "Tonalità",
-  "musicalKey.description": "Scegli la tonalità principale. Se il brano cambia tonalità, scegli quella con cui è solitamente identificato. Lascia vuoto per i brani modali o atonali.",
+  "musicalKey.description": "Scegli la tonalità principale. Se il brano cambia tonalità, scegli quella per cui è più noto o quella in cui inizia il canto. Lascia vuoto per i brani modali o atonali.",
   "musicalKey.add": "Aggiungi una tonalità",
   "musicalKey.remove": "Rimuovi la tonalità",
   "musicalKey.addSharp": "Aggiungi un diesis",

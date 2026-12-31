@@ -348,7 +348,7 @@
   "vocalRange.unusual": "這遠遠超出了{part}的常規音域。請確認是否相差了一個八度。",
   "vocalRange.keyboardHint": "可以在五線譜上拖曳，或用 ↑↓ 鍵移動一級、Shift+↑↓ 移動一個八度。",
   "musicalKey.title": "調性",
-  "musicalKey.description": "請選擇主要的調。如果作品中途轉調，請選擇通常用來稱呼該作品的調。調式音樂或無調性作品請保持未設定。",
+  "musicalKey.description": "請選擇主要的調。如果作品中途轉調，請選擇該作品最為人熟知的調，或演唱開始時的調。調式音樂或無調性作品請保持未設定。",
   "musicalKey.add": "新增調性",
   "musicalKey.remove": "刪除調性",
   "musicalKey.addSharp": "增加升記號",

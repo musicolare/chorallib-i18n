@@ -348,7 +348,7 @@
   "vocalRange.unusual": "{part}의 일반적인 음역에서 크게 벗어났습니다. 옥타브가 틀리지 않았는지 확인해 주세요.",
   "vocalRange.keyboardHint": "오선 위를 드래그하거나 ↑↓ 키로 한 음, Shift+↑↓로 한 옥타브 움직일 수 있습니다.",
   "musicalKey.title": "조성",
-  "musicalKey.description": "주된 조성을 선택하세요. 중간에 조가 바뀌는 경우에는 그 작품의 조성으로 흔히 불리는 것을 선택합니다. 선법이나 무조 작품은 미설정으로 두세요.",
+  "musicalKey.description": "주된 조성을 선택하세요. 중간에 조가 바뀌는 경우에는 그 작품의 조성으로 널리 알려진 것이나 노래가 시작되는 부분의 조성을 선택합니다. 선법이나 무조 작품은 미설정으로 두세요.",
   "musicalKey.add": "조성 추가",
   "musicalKey.remove": "조성 삭제",
   "musicalKey.addSharp": "샤프 추가",

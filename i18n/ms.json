@@ -348,7 +348,7 @@
   "vocalRange.unusual": "Not ini jauh di luar julat biasa {part}. Sila semak sama ada ia tersasar satu oktaf.",
   "vocalRange.keyboardHint": "Seret pada baluk, atau gunakan ↑↓ untuk satu langkah dan Shift+↑↓ untuk satu oktaf.",
   "musicalKey.title": "Nada",
-  "musicalKey.description": "Pilih nada utama karya (contohnya G major). Jika karya bertukar nada, pilih nada yang biasanya digunakan untuk mengenali karya itu. Biarkan kosong bagi karya modal atau atonal.",
+  "musicalKey.description": "Pilih nada utama karya (contohnya G major). Jika karya bertukar nada, pilih nada yang paling dikenali bagi karya itu, atau nada semasa nyanyian bermula. Biarkan kosong bagi karya modal atau atonal.",
   "musicalKey.add": "Tambah nada",
   "musicalKey.remove": "Buang nada",
   "musicalKey.addSharp": "Tambah satu syap",

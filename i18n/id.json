@@ -348,7 +348,7 @@
   "vocalRange.unusual": "Nada ini jauh di luar wilayah biasa {part}. Periksa apakah ada selisih satu oktaf.",
   "vocalRange.keyboardHint": "Seret di paranada, atau gunakan ↑↓ untuk satu langkah dan Shift+↑↓ untuk satu oktaf.",
   "musicalKey.title": "Nada dasar",
-  "musicalKey.description": "Pilih nada dasar utama. Jika karya berganti nada dasar, pilih yang biasanya digunakan untuk menyebut karya tersebut. Biarkan kosong untuk karya modal atau atonal.",
+  "musicalKey.description": "Pilih nada dasar utama. Jika karya berganti nada dasar, pilih yang paling dikenal untuk karya tersebut, atau nada dasar saat nyanyian dimulai. Biarkan kosong untuk karya modal atau atonal.",
   "musicalKey.add": "Tambahkan nada dasar",
   "musicalKey.remove": "Hapus nada dasar",
   "musicalKey.addSharp": "Tambah satu kres",

@@ -41,6 +41,7 @@
   "common.clear": "Cancella",
   "common.help": "Aiuto",
   "common.remove": "Rimuovi",
+  "common.delete.usedByScores": "Eliminazione non riuscita: in uso in {count, plural, one {# partitura} other {# partiture}}.",
   "common.edit": "Modifica",
   "common.share": "Condividi",
   "common.showPassword": "Mostra password",

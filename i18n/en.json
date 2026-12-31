@@ -41,6 +41,7 @@
   "common.clear": "Clear",
   "common.help": "Help",
   "common.remove": "Remove",
+  "common.delete.usedByScores": "Not deleted because {count, plural, one {# score uses this} other {# scores use this}}.",
   "common.edit": "Edit",
   "common.share": "Share",
   "common.showPassword": "Show password",

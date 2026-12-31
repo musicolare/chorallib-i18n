@@ -41,6 +41,7 @@
   "common.clear": "Borrar",
   "common.help": "Ayuda",
   "common.remove": "Eliminar",
+  "common.delete.usedByScores": "No se ha eliminado porque se utiliza en {count, plural, one {# partitura} other {# partituras}}.",
   "common.edit": "Editar",
   "common.share": "Compartir",
   "common.showPassword": "Mostrar contraseña",

@@ -213,6 +213,8 @@
   "edit.history.placeholder": "履歴を選択してください",
   "edit.history.restore": "復元",
   "edit.history.restored": "履歴をフォームに反映しました",
+  "edit.error.deletedPeople": "{names} は削除されているため、保存できませんでした。外すか、一覧から選び直してください。別の登録にまとめられていることがあります。",
+  "edit.person.deleted": "削除済み",
   "edit.competitions.tab": "コンクール受賞歴",
   "edit.competitions.note": "コンクールの受賞歴は、コンクールのページからのみ登録できます。\nこの画面では登録・編集できません。各コンクールの年度・支部のページで出場記録と受賞を登録すると、このページにも表示されます。",
   "edit.competitions.list": "コンクール一覧を見る",

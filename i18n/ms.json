@@ -213,6 +213,8 @@
   "edit.history.placeholder": "Pilih versi",
   "edit.history.restore": "Pulihkan",
   "edit.history.restored": "Versi dipulihkan ke borang",
+  "edit.error.deletedPeople": "Perubahan tidak disimpan kerana {names} telah dipadamkan. Buang nama yang dipadamkan atau pilih semula daripada senarai. Nama itu mungkin telah digabungkan dengan entri lain.",
+  "edit.person.deleted": "Dipadamkan",
   "edit.competitions.tab": "Anugerah Pertandingan",
   "edit.competitions.note": "Anugerah pertandingan hanya boleh didaftarkan dari halaman pertandingan.\nAnugerah tidak boleh ditambah atau disunting di sini. Setelah penyertaan dan anugerah didaftarkan di halaman tahun dan cawangan pertandingan, ia juga akan dipaparkan di halaman ini.",
   "edit.competitions.list": "Lihat pertandingan",

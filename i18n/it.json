@@ -213,6 +213,8 @@
   "edit.history.placeholder": "Seleziona una versione",
   "edit.history.restore": "Ripristina",
   "edit.history.restored": "Versione ripristinata nel modulo",
+  "edit.error.deletedPeople": "Le modifiche non sono state salvate perché queste voci sono state eliminate: {names}. Rimuovile o selezionale di nuovo dall’elenco. Potrebbero essere state unite a un’altra voce.",
+  "edit.person.deleted": "Eliminato",
   "edit.competitions.tab": "Premi ai concorsi",
   "edit.competitions.note": "I premi ai concorsi possono essere registrati solo dalle pagine dei concorsi.\nNon è possibile aggiungerli o modificarli qui. Una volta registrate le partecipazioni e i premi nella pagina dell’anno e della sezione del concorso, appariranno anche in questa pagina.",
   "edit.competitions.list": "Vedi i concorsi",

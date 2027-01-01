@@ -213,6 +213,8 @@
   "edit.history.placeholder": "Valige versioon",
   "edit.history.restore": "Taasta",
   "edit.history.restored": "Versioon taastati vormi",
+  "edit.error.deletedPeople": "Muudatusi ei salvestatud, sest need kirjed on kustutatud: {names}. Eemaldage need või valige loendist uuesti. Need võivad olla liidetud teise kirjega.",
+  "edit.person.deleted": "Kustutatud",
   "edit.competitions.tab": "Konkursiauhinnad",
   "edit.competitions.note": "Konkursiauhindu saab lisada ainult konkursi lehtedel.\nSiin ei saa neid lisada ega muuta. Kui konkursi aasta ja piirkonna lehel on osalejad ja auhinnad lisatud, kuvatakse need ka sellel lehel.",
   "edit.competitions.list": "Vaata konkursse",

@@ -213,6 +213,8 @@
   "edit.history.placeholder": "选择版本",
   "edit.history.restore": "恢复",
   "edit.history.restored": "版本已恢复到表单",
+  "edit.error.deletedPeople": "由于 {names} 已被删除，未能保存。请将其移除，或从列表中重新选择。它可能已合并到其他条目。",
+  "edit.person.deleted": "已删除",
   "edit.competitions.tab": "比赛获奖记录",
   "edit.competitions.note": "比赛获奖记录只能在比赛页面中登记。\n此处无法添加或编辑。在各比赛的年度・赛区页面登记参赛记录和奖项后，也会显示在本页面上。",
   "edit.competitions.list": "查看比赛列表",

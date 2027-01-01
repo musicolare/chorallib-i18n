@@ -213,6 +213,8 @@
   "edit.history.placeholder": "Sélectionner une version",
   "edit.history.restore": "Restaurer",
   "edit.history.restored": "Version restaurée dans le formulaire",
+  "edit.error.deletedPeople": "Vos modifications n’ont pas été enregistrées, car ces fiches ont été supprimées : {names}. Retirez-les ou sélectionnez-les à nouveau dans la liste. Elles ont peut-être été fusionnées avec une autre fiche.",
+  "edit.person.deleted": "Supprimé",
   "edit.competitions.tab": "Prix de concours",
   "edit.competitions.note": "Les prix de concours ne peuvent être enregistrés que depuis les pages des concours.\nIls ne peuvent pas être ajoutés ni modifiés ici. Une fois les participations et les prix enregistrés sur la page de l’année et de la région du concours, ils apparaîtront également sur cette page.",
   "edit.competitions.list": "Voir les concours",

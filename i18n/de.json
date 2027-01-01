@@ -213,6 +213,8 @@
   "edit.history.placeholder": "Version auswählen",
   "edit.history.restore": "Wiederherstellen",
   "edit.history.restored": "Version im Formular wiederhergestellt",
+  "edit.error.deletedPeople": "Ihre Änderungen wurden nicht gespeichert, weil diese Einträge gelöscht wurden: {names}. Entfernen Sie sie oder wählen Sie sie erneut aus der Liste aus. Möglicherweise wurden sie mit einem anderen Eintrag zusammengeführt.",
+  "edit.person.deleted": "Gelöscht",
   "edit.competitions.tab": "Wettbewerbsauszeichnungen",
   "edit.competitions.note": "Wettbewerbsauszeichnungen können nur über die Wettbewerbsseiten eingetragen werden.\nHier können sie nicht hinzugefügt oder bearbeitet werden. Sobald Teilnahmen und Auszeichnungen auf der Seite des jeweiligen Wettbewerbsjahres und der Region eingetragen sind, erscheinen sie auch auf dieser Seite.",
   "edit.competitions.list": "Wettbewerbe ansehen",

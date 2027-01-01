@@ -213,6 +213,8 @@
   "edit.history.placeholder": "Selecciona una versión",
   "edit.history.restore": "Restaurar",
   "edit.history.restored": "Versión restaurada en el formulario",
+  "edit.error.deletedPeople": "No se guardaron los cambios porque estas entradas se eliminaron: {names}. Quítalas o vuelve a seleccionarlas en la lista. Es posible que se hayan fusionado con otra entrada.",
+  "edit.person.deleted": "Eliminado",
   "edit.competitions.tab": "Premios en concursos",
   "edit.competitions.note": "Los premios en concursos solo se pueden registrar desde las páginas de concursos.\nNo se pueden añadir ni editar aquí. Una vez registradas las participaciones y los premios en la página del año y la sede del concurso, también aparecerán en esta página.",
   "edit.competitions.list": "Ver concursos",

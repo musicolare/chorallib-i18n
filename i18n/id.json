@@ -213,6 +213,8 @@
   "edit.history.placeholder": "Pilih versi",
   "edit.history.restore": "Pulihkan",
   "edit.history.restored": "Versi dipulihkan ke formulir",
+  "edit.error.deletedPeople": "Perubahan tidak disimpan karena {names} telah dihapus. Hapus nama tersebut dari formulir atau pilih kembali dari daftar. Nama itu mungkin telah digabungkan ke entri lain.",
+  "edit.person.deleted": "Dihapus",
   "edit.competitions.tab": "Penghargaan Kompetisi",
   "edit.competitions.note": "Penghargaan kompetisi hanya dapat didaftarkan dari halaman kompetisi.\nPenghargaan tidak dapat ditambahkan atau diedit di sini. Setelah partisipasi dan penghargaan didaftarkan di halaman tahun dan cabang kompetisi, keduanya juga akan muncul di halaman ini.",
   "edit.competitions.list": "Lihat kompetisi",
